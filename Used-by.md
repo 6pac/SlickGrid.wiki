@@ -1,7 +1,7 @@
 (Edit the page to let me know how you are using SlickGrid)
 
 <ul>
-<li><a href="https://www.picostat.com/dash" target="_blank">Picostat Statistical Application</a> - Slickgrid is used to render CSV datasets so that they can be viewed without leaving the browser.</li>
+<li><a href="https://r-data.pmagunia.com" target="_blank">R data</a> - Slickgrid is used to render CSV datasets so that they can be viewed without leaving the browser.</li>
 <li><a href="https://www.mobilerunwayservices.com" target="_blank">Mobile Runway services</a> - Portal with standard- and custom-made apps</li>
 <li><a href="http://www.datazap.me" target="_blank">Datazap</a> - Free automotive data log visualization 
 <li><a href="http://rev.informatica.com" target="_blank">REV by Informatica</a> - Intelligent data preparation for everyone</li>
