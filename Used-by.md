@@ -1,6 +1,7 @@
 (Edit the page to let me know how you are using SlickGrid)
 
 <ul>
+<li><a href="https://r-data.pmagunia.com/dash" target="_blank">R-Data</a> - Slickgrid is used to present CSV dataset files. You can see Slickgrid in action by clicking on one of the dataset links on the dashboard.</li>
 <li><a href="https://www.mobilerunwayservices.com" target="_blank">Mobile Runway services</a> - Portal with standard- and custom-made apps</li>
 <li><a href="http://www.datazap.me" target="_blank">Datazap</a> - Free automotive data log visualization 
 <li><a href="http://rev.informatica.com" target="_blank">REV by Informatica</a> - Intelligent data preparation for everyone</li>
