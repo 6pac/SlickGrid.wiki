@@ -27,7 +27,7 @@ As included in the examples or described in stable releases:
 | dataItemColumnValueExtractor | null | document me |
 | frozenBottom | false | document me | 
 | frozenColumn | -1 | freeze columns 0 = first column frozen 1 = first 2 columns etc. |
-| frozenRow | -1 | freeze rows index starts at 0 |
+| frozenRow | -1 | freeze rows index starts at 0 See: [Example: Frozen Colomns](https://github.com/6pac/SlickGrid/wiki/Examples#frozen-columns-and-rows)  |
 | forceFitColumns | false | Force column sizes to fit into the container (preventing horizontal scrolling). Effectively sets column width to be 1/Number of Columns which on small containers may not be desirable |
 | forceSyncScrolling | false ||
 | formatterFactory | null | A factory object responsible to creating a formatter for a given cell. Must implement getFormatter(column). |
