@@ -19,11 +19,15 @@ As included in the examples or described in stable releases:
 | enableAddRow | false | If true, a blank row will be displayed at the bottom - typing values in that row will add a new one. Must subscribe to onAddNewRow to save values. |
 | enableAsyncPostRender | false | If true, async post rendering will occur and asyncPostRender delegates on columns will be called. |
 | enableCellRangeSelection | null| **WARNING**: Not contained in SlickGrid 2.1, may be deprecated |
-| enableCellNavigation | true | Appears to enable cell virtualisation for optimised speed with large datasets |
+| enableCellNavigation | true | Appears to enable cell virtualization for optimized speed with large datasets |
 | enableColumnReorder | true||
 | enableRowReordering | null| **WARNING**: Not contained in SlickGrid 2.1, may be deprecated |
 | enableTextSelectionOnCells | false||
 | explicitInitialization | false | See: [Example: Explicit Initialization](http://6pac.github.com/SlickGrid/examples/example-explicit-initialization.html) |
+| dataItemColumnValueExtractor | null | document me |
+| frozenBottom | false | document me | 
+| frozenColumn | -1 | freeze columns 0 = first column frozen 1 = first 2 columns etc. |
+| frozenRow | -1 | freeze rows index starts at 0 |
 | forceFitColumns | false | Force column sizes to fit into the container (preventing horizontal scrolling). Effectively sets column width to be 1/Number of Columns which on small containers may not be desirable |
 | forceSyncScrolling | false ||
 | formatterFactory | null | A factory object responsible to creating a formatter for a given cell. Must implement getFormatter(column). |
