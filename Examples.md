@@ -35,7 +35,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Footer totals row](http://6pac.github.io/SlickGrid/examples/example-footer-totals.html)
 * [(most comprehensive) Using a filtered data view to drive the grid](http://6pac.github.io/SlickGrid/examples/example4-model.html)
 * [Optimizing DataView for 500'000 rows](http://6pac.github.io/SlickGrid/examples/example-optimizing-dataview.html)
-* [Optimizing DataView Updates](example-optimizing-updates.html)
+* [Optimizing DataView Updates](http://6pac.github.io/SlickGrid/examples/example-optimizing-updates.html)
 * [AJAX-loading data with search](http://6pac.github.io/SlickGrid/examples/example6-ajax-loading.html)
 * [AJAX-loading data, second example](http://6pac.github.io/SlickGrid/examples/example6-ajax-loading-yahoo.html)
 * [Sorting by an index, getItem method](http://6pac.github.io/SlickGrid/examples/example13-getItem-sorting.html)
