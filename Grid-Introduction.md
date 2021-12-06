@@ -1,4 +1,4 @@
-Although the source of the [first example](http://6pac.github.com/SlickGrid/examples/example1-simple.html) is self-explanatory, it's worth pointing out the basics of SlickGrid. The following line:
+Although the source of the [first example](http://6pac.github.io/SlickGrid/examples/example1-simple.html) is self-explanatory, it's worth pointing out the basics of SlickGrid. The following line:
 
 `var slickgrid = new Slick.Grid(container, rows, columns, options);`
 
