@@ -59,6 +59,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Row reordering (simple example without delete)](http://6pac.github.io/SlickGrid/examples/example9-row-reordering-simple.html)
 * [Using background post-rendering to add graphs](http://6pac.github.io/SlickGrid/examples/example10-async-post-render.html)
 * [Background post-rendering with async cleanup](http://6pac.github.io/SlickGrid/examples/example10a-async-post-render-cleanup.html)
+* [Auto scroll when dragging](http://6pac.github.io/SlickGrid/examples/example-auto-scroll-when-dragging.html) (new)
 
 ## Bootstrap, Dynamic Grids and Third Party component editors
 
