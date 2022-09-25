@@ -24,7 +24,7 @@ Prior to this new version, we required jQueryUI to be installed, that was even f
 
 ### Changes & Alternatives Libraries
 
-The biggest drop in size can be seen when creating a basic grid since we replaced `jQueryUI`, `jquery.event.drop-2.3.0` and `jquery.mousewheel.js` with [SortableJS](https://sortablejs.github.io/Sortable/) and `slick.interactions.js` which itself is a tiny 250 lines of code (-50 lines of comments) that will take care of column resize and dragging. On top of the huge drop in size, it also works with touch and even cell/row selection (dragging) will work just fine on touch devices.
+The biggest drop in size can be seen when creating a basic grid since we replaced `jQueryUI`, `jquery.event.drop-2.3.0` and `jquery.mousewheel.js` with [SortableJS](https://sortablejs.github.io/Sortable/) and `slick.interactions.js` which itself is a tiny 250 lines of code (-50 lines of comments) that will take care of column resize and dragging. On top of the huge drop in size, it also works with touch and will work with even cell/row selection (dragging) on touch devices.
 
 ##### Basic Grid
 Creating basic grids is where we get the biggest file size drop (6.5x smaller) as you can see below (section on the right)
