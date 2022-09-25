@@ -149,13 +149,13 @@ window.Sortable = Sortable; // make it globally available through window object
 ## Live Demo
 We only modified a few examples that no longer use jQueryUI, the main Examples that you can take a look at are the following
 - [Example4-model (most comprehensive](http://6pac.github.io/SlickGrid/examples/example4-model.html)
-   - it uses the new minified JS+CSS versions included in the (`/dist`) folder
+   - it uses the new minified JS+CSS versions included in the ([`dist/`](https://github.com/6pac/SlickGrid/tree/master/dist)) folder
    - it does not use jQueryUI
    - it uses the optional unicode icon stylesheet to cover for the missing jQueryUI icons
    - it uses the new `Slick.Editors.Flatpickr` and also the Slider rewritten in pure JS 
 - [Example - Draggable Grouping](http://6pac.github.io/SlickGrid/examples/example-draggable-grouping.html)
   - it does not use jQueryUI
-  - it uses the plugin `Slick.DraggableGrouping` that was updated to strictly use `SortableJS`
+  - it uses the plugin `Slick.DraggableGrouping` that was updated to strictly work with `SortableJS`
 - All the Basic Grids were updated to no longer use jQueryUI
   - [Basic use with configuration](http://6pac.github.io/SlickGrid/examples/example1-simple.html)
   - [Adding some formatting](http://6pac.github.io/SlickGrid/examples/example2-formatters.html)
@@ -163,4 +163,4 @@ We only modified a few examples that no longer use jQueryUI, the main Examples t
   - [Highlighting and flashing cells](http://6pac.github.io/SlickGrid/examples/example14-highlighting.html)
   - [Adding some formatting](http://6pac.github.io/SlickGrid/examples/example2-formatters-event.html)
 
-We did **not** modify all Examples, there are still plenty of them using jQueryUI (even though it's optional, you can still use jQueryUI if you wish). If you want to help in removing jQueryUI from more Examples, we would certainly be happy to receive PRs (Pull Request) for that matter.
+We did **not** modify all Examples, there are still plenty of them using jQueryUI (mentioning again that even if it's now optional, you can still use jQueryUI if you wish to). If you want to help in removing jQueryUI from more Examples, we would certainly be happy to receive PRs (Pull Request) for that matter.
