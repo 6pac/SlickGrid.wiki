@@ -135,7 +135,7 @@ You can also optionally use the new minified versions (we also included source m
 ```
 
 ### Import/Require SortableJS
-Some user might prefer to load SortableJS with `import` or `require` (instead of `<script>`), that works too but you will also need to make sure it's assigned on the global `window` object to make `Sortable` available in SlickGrid.
+Some user might prefer to load SortableJS with `import` or `require` (instead of `<script>`), that works too but you might also need to assign it to the global `window` object to make `Sortable` available in SlickGrid. You might have other ways to assign it globally with WebPack or Rollup, just remember to make it available globally so that it's available in SlickGrid.
 ```js
 import 'slickgrid/slick.core';
 import 'slickgrid/slick.grid';
@@ -152,7 +152,7 @@ We only modified a few examples that no longer use jQueryUI, the main Examples t
    - it uses the new minified JS+CSS versions included in the ([`dist/`](https://github.com/6pac/SlickGrid/tree/master/dist)) folder
    - it does not use jQueryUI
    - it uses the optional unicode icon stylesheet to cover for the missing jQueryUI icons
-   - it uses the new `Slick.Editors.Flatpickr` and also the Slider rewritten in pure JS 
+   - it uses the new `Slick.Editors.Flatpickr` (which uses [Flatpickr](https://flatpickr.js.org/) 3rd party lib) and also has the Slider Editor rewritten in pure JS 
 - [Example - Draggable Grouping](http://6pac.github.io/SlickGrid/examples/example-draggable-grouping.html)
   - it does not use jQueryUI
   - it uses the plugin `Slick.DraggableGrouping` that was updated to strictly work with `SortableJS`
