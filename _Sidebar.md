@@ -7,6 +7,7 @@ SlickGrid Repo
 * [[BugFix List]]
 * [[Enhancement List]]
 * [[Sharing Sample Pages]]
+* [Announcement & Migration to 3.0.0](/6pac/SlickGrid/wiki/Major-version-3.0----Removal-of-jQueryUI-requirement-(replaced-by-SortableJS))
 
 Jump Start
 * [[Examples]]
