@@ -59,16 +59,16 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Row reordering (simple example without delete)](http://6pac.github.io/SlickGrid/examples/example9-row-reordering-simple.html)
 * [Using background post-rendering to add graphs](http://6pac.github.io/SlickGrid/examples/example10-async-post-render.html)
 * [Background post-rendering with async cleanup](http://6pac.github.io/SlickGrid/examples/example10a-async-post-render-cleanup.html)
-* [Auto scroll when dragging](http://6pac.github.io/SlickGrid/examples/example-auto-scroll-when-dragging.html) (new)
+* [Auto scroll when dragging](http://6pac.github.io/SlickGrid/examples/example-auto-scroll-when-dragging.html)
 
 ## Bootstrap, Dynamic Grids and Third Party component editors
 
 * [Putting multiple grids on a page](http://6pac.github.io/SlickGrid/examples/example-multi-grid-basic.html)
 * [With Bootstrap 3 header](http://6pac.github.io/SlickGrid/examples/example-bootstrap-3-header.html)
-* [SlickGrid inside jQuery Accordion](http://6pac.github.io/SlickGrid/examples/example-jquery-accordion.html)
-* [Dynamically created SlickGrid inside jQuery tabs](http://6pac.github.io/SlickGrid/examples/example-dynamic-with-jquery-tabs.html)
-* [Dynamically created SlickGrid with DataView and filtering, inside jQuery tabs](http://6pac.github.io/SlickGrid/examples/example-dynamic-filtered-with-jquery-tabs.html)
-* [jQuery Autocomplete editor](http://6pac.github.io/SlickGrid/examples/example-autocomplete-editor.html)
+* [SlickGrid inside jQueryUI Accordion](http://6pac.github.io/SlickGrid/examples/example-jquery-accordion.html)
+* [Dynamically created SlickGrid inside jQueryUI tabs](http://6pac.github.io/SlickGrid/examples/example-dynamic-with-jquery-tabs.html)
+* [Dynamically created SlickGrid with DataView and filtering, inside jQueryUI tabs](http://6pac.github.io/SlickGrid/examples/example-dynamic-filtered-with-jquery-tabs.html)
+* [jQueryUI Autocomplete editor](http://6pac.github.io/SlickGrid/examples/example-autocomplete-editor.html)
 * [Select2 javascript drop-down editor](http://6pac.github.io/SlickGrid/examples/example-select2-editor.html)
 * [Select2 Multiselect javascript drop-down editor](http://6pac.github.io/SlickGrid/examples/example-select2-multiselect-editor.html)
 * [Multi-select javascript drop-down editor](http://6pac.github.io/SlickGrid/examples/example-multiselect-editor.html)
@@ -88,7 +88,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [3 Plugins combo: RowDetail / RowMoveManager / RowMove](https://6pac.github.io/SlickGrid/examples/example-row-detail-selection-and-move.html)
 * [Move Rows between 2 grids](https://6pac.github.io/SlickGrid/examples/example-drag-row-between-grids.html)
 * [Initialising header column sorting using an external function](http://6pac.github.io/SlickGrid/examples/example-external-headersort.html)
-* [Plugin: Custom Tooltip](http://6pac.github.io/SlickGrid/examples/example-plugin-custom-tooltip.html) (new)
+* [Plugin: Custom Tooltip](http://6pac.github.io/SlickGrid/examples/example-plugin-custom-tooltip.html)
 
 ## Frozen Columns and Rows
 * [Frozen Columns (based on example4-model)](http://6pac.github.io/SlickGrid/examples/example-frozen-columns.html)
