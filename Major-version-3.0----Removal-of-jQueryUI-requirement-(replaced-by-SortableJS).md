@@ -7,6 +7,7 @@ Bonus, we now also include minified versions (with source maps) of all JS/CSS fi
 - replace [jQueryUI](https://jqueryui.com/) with [SortableJS](https://sortablejs.github.io/Sortable/)
 - replace `jquery.event.drag-2.3.0.js` & `jquery.mousewheel.js` with a new file `slick.interactions.js`
    - note that the `jquery.event.drag` replacement should work for 90% of the use cases, the exception might be when you need to use `jquery.event.drop-2.3.0.js`, in other words `slick.interactions.js` will be used unless you purposely load `jquery.event.drag` which would then take priority
+   - as for `jquery.mousewheel.js` it is no longer used anywhere, it was entirely replaced with `slick.interactions.js`
 - add [`dist/`](https://github.com/6pac/SlickGrid/tree/master/dist) folder to serve minified JS/CSS files
 
 ### Why replace [jQueryUI](https://jqueryui.com/) with [SortableJS](https://sortablejs.github.io/Sortable/)?
@@ -27,17 +28,17 @@ Prior to this new version, we required jQueryUI to be installed, that was even f
 The biggest drop in size can be seen when creating a basic grid since we replaced `jQueryUI`, `jquery.event.drop-2.3.0` and `jquery.mousewheel.js` with [SortableJS](https://sortablejs.github.io/Sortable/) and `slick.interactions.js` which itself is a tiny 250 lines of code (-50 lines of comments) that will take care of column resize and dragging. On top of the huge drop in size, it also works with touch and will work with even cell/row selection (dragging) on touch devices.
 
 ##### Basic Grid
-Creating basic grids is where we get the biggest file size drop (6.5x smaller) as you can see below (section on the right)
-| before | size (js+css) | after | size |
-|-------|-------|-------|-------|
-| [jQueryUI](https://jqueryui.com/) | 250+31Kb | [SortableJS](https://sortablejs.github.io/Sortable/) | 44Kb |
-| `jquery.event.drag-2.3.0` | 10Kb | [`slick.interactions.js`](https://github.com/6pac/SlickGrid/blob/master/slick.interactions.js) (new) | 4Kb |
-| `jquery.mousewheel.js` | 3Kb | "  " |  |
-| Total | **294Kb** | | **48Kb** |
+Creating basic grids is where we get the biggest drop in file size (6.5x smaller) as you can see below (see the section on the right)
+| before | size (js+css) | after | size | notes |
+|--------|---------------|-------|------|-------|
+| [jQueryUI](https://jqueryui.com/) | 250+31Kb | [SortableJS](https://sortablejs.github.io/Sortable/) | 44Kb | |
+| `jquery.event.drag-2.3.0` | 10Kb | [`slick.interactions.js`](https://github.com/6pac/SlickGrid/blob/master/slick.interactions.js) (new) | 4Kb | if jQuery.event is loaded <br> it will use its drag&drop instead of the one from `slick.interactions.js` |
+| `jquery.mousewheel.js` | 3Kb | "  " | | no longer used anywhere, you should remove it from your imports |
+| Total | **294Kb** | | **48Kb** | |
 
 ##### Grid with Editors
 
-When creating grids with Editors, you can see below a list of possible alternative 3rd party libs (which are all written in pure JS) which you can use to replace some or all of jQueryUI features (like Editors), note that these are all just suggestions and you can still choose anything else or keep using jQueryUI. The sizes shown below are all minified versions (`min.[js|css]`) and as you can see if we add them all up, it is still much smaller in size (291kb vs 115kb which is 2.5x smaller). We can only assume this to be even smaller with GZip, even though we don't have the stats for that.
+When creating grids with Editors, you can see below a list of possible alternative 3rd party libs (which are all written in pure JS) which you can use to replace some or all of jQueryUI features (like Editors), note that these are all just suggestions and you can still choose anything else or keep using jQueryUI. The sizes shown below are all minified versions (`min.[js|css]`) and as you can see if we add them all up, it is still much smaller in size (291kb vs 115kb which is 2.5x smaller). We can only assume this to be even smaller with GZip, even though we don't have the stats for that. Note again that nothing stops you from still using jQueryUI for Editors if you find that simpler.
 
 | before | size | after (with suggestions) | size (js+css) | notes/demo |
 |-------|-------|-------|------|------|
@@ -146,8 +147,8 @@ import Sortable from 'sortablejs';
 window.Sortable = Sortable; // make it globally available through window object
 ```
 
-## Live Demo
-We only modified a few examples that no longer use jQueryUI, the main Examples that you can take a look at are the following
+## Live Demos
+We only modified a few examples which no longer use jQueryUI, the main Examples that were modified and you can see live demos are the following
 - [Example4-model (most comprehensive](http://6pac.github.io/SlickGrid/examples/example4-model.html)
    - it uses the new minified JS+CSS versions included in the ([`dist/`](https://github.com/6pac/SlickGrid/tree/master/dist)) folder
    - it does not use jQueryUI
@@ -163,4 +164,4 @@ We only modified a few examples that no longer use jQueryUI, the main Examples t
   - [Highlighting and flashing cells](http://6pac.github.io/SlickGrid/examples/example14-highlighting.html)
   - [Adding some formatting](http://6pac.github.io/SlickGrid/examples/example2-formatters-event.html)
 
-We did **not** modify all Examples, there are still plenty of them using jQueryUI (mentioning again that even if it's now optional, you can still use jQueryUI if you wish to). If you want to help in removing jQueryUI from more Examples, we would certainly be happy to receive PRs (Pull Request) for that matter.
+We did **not** modify all Examples, there are still plenty of them using jQueryUI (just mentioning again that even if jQueryUI is now optional, you can still use it if you wish to). Also, if you want to help in removing jQueryUI from more Examples, we would certainly be happy to receive PRs (Pull Request) for that matter.
