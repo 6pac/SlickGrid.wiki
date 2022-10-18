@@ -145,6 +145,7 @@ import Sortable from 'sortablejs';
 // const Sortable = require('sortablejs'); 
 
 window.Sortable = Sortable; // make it globally available through window object
+// window.Sortable = Sortable.default || Sortable; // in some case you might need to pull it from default
 ```
 
 ## Live Demos
