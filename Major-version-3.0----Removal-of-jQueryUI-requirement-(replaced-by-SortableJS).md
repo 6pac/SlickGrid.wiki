@@ -38,7 +38,7 @@ Creating basic grids is where we identify the biggest drop in file size (6.5x sm
 
 ##### Grid with Editors
 
-When creating grids with Editors, you can see below a list of possible 3rd party alternative libs (which are all written in pure JS) which you can use to replace some or all of jQueryUI features (like Editors), please note that these are all just suggestions and you can still choose whatever else you want or even stick with jQueryUI, it's really up to you. The sizes shown below are all for minified versions (`min.[js|css]`) and as you can see if we add them all up, it is still much smaller in size (291kb vs 115kb which is 2.5x smaller). We can only assume that they'll be even smaller when GZip, even though we don't have the stats to prove that. Note again that nothing stops you from still using jQueryUI for Editors if it is still your preference (at least now you have the choice).
+When creating grids with Slick.Editors use, we are showing below a list of possible 3rd party lib alternatives (which are all written in pure JS) which you can use to replace some or all of jQueryUI features (mostly for Slick.Editors), please note that these are all just suggestions and you can still choose whichever lib you want or even stick with jQueryUI, it's really up to you. The sizes shown below are all for minified versions (`min.[js|css]`) and as you can see if we sum up all alternatives, we are still much smaller in size (291kb vs 115kb which is 2.5x smaller). We can only assume that they'll be even smaller when GZip, even though we don't have the stats to prove that. Note again that nothing stops you from still using jQueryUI for Editors if it is still your preference (at least now, you have the choice).
 
 | before | size | after (with suggestions) | size (js+css) | notes/demo |
 |-------|-------|-------|------|------|
@@ -75,7 +75,7 @@ Please note that the `Slick.DraggableGrouping` Plugin had its CSS file in the wr
 + <script src="../slick.interactions.js"></script>
 ```
 
-#### Replace CSS Styling - simple unicode icons instead of jQueryUI icons
+#### Replace CSS Styling - simple unicode icons instead of jQueryUI icons (*optional)
 This new CSS file is mainly for **demo purpose** and the icons are expected to be different in every browser, which is why we provided it as a separate and **optional** file, in fact we strongly recommend that you use a separate icons library like Font-Awesome or anything similar.
 ```diff
 - <link rel="stylesheet" href="../css/smoothness/jquery-ui.css" type="text/css"/>
@@ -127,7 +127,7 @@ var columns = [
 </script>
 ```
 #### Minified Versions available
-You can also optionally use the new minified versions (we also include source maps for debugging purposes)
+You can now choose to use the new minified versions of all JS/CSS files (we also included source maps for debugging purposes)
 
 ```diff
 + <script src="https://cdn.jsdelivr.net/npm/sortablejs/Sortable.min.js"></script>
@@ -136,7 +136,7 @@ You can also optionally use the new minified versions (we also include source ma
 ```
 
 ### Import/Require SortableJS
-Some users might prefer to load SortableJS with `import` or `require` (instead of `<script>`), that works too but you might also need to assign it to the global `window` object to make `Sortable` available in SlickGrid. You might have other ways to assign it globally with WebPack or Rollup, just remember to make it available globally so that SlickGrid can use it (or else SlickGrid will throw an error).
+Some users might prefer to load SortableJS with `import` or `require` (instead of `<script>`), that works too but please be aware that you might also need to assign it to the global `window` object to make `Sortable` available in SlickGrid. You might have other ways to assign it globally with WebPack or Rollup, just remember to make it available globally so that SlickGrid can use it (note that SlickGrid will throw an error if it can't find it).
 ```js
 import 'slickgrid/slick.core';
 import 'slickgrid/slick.grid';
@@ -149,22 +149,23 @@ window.Sortable = Sortable; // make it globally available through window object
 ```
 
 ## Live Demos
-We only modified a few examples that no longer use jQueryUI, the main Examples that were modified, and you can see live demos, are the following
+We modified nearly all examples to no longer use jQueryUI (unless it's jQueryUI specific, like accordions & tabs), take a look at these main Examples that were modified, and try the live demos
 - [Example4-model (most comprehensive](http://6pac.github.io/SlickGrid/examples/example4-model.html)
    - it uses the new minified JS+CSS versions from the new ([`dist/`](https://github.com/6pac/SlickGrid/tree/master/dist)) folder
    - it does not use jQueryUI at all
    - it uses the optional unicode icon stylesheet to add missing jQueryUI icons
-   - it uses the new `Slick.Editors.Flatpickr` (which uses [Flatpickr](https://flatpickr.js.org/) 3rd party lib) and also has the Slider Editor rewritten in pure JS 
+   - it uses the new `Slick.Editors.Flatpickr` (which uses [Flatpickr](https://flatpickr.js.org/) 3rd party lib) and also has the new Slider Editors
 - [Example - Draggable Grouping](http://6pac.github.io/SlickGrid/examples/example-draggable-grouping.html)
   - it does not use jQueryUI
   - it uses the plugin `Slick.DraggableGrouping` that was updated to strictly work with `SortableJS`
-- All the Basic Grids were updated to no longer use jQueryUI
+- All the Basic Grids were updated and no longer uses jQueryUI
   - [Basic use with configuration](http://6pac.github.io/SlickGrid/examples/example1-simple.html)
   - [Adding some formatting](http://6pac.github.io/SlickGrid/examples/example2-formatters.html)
   - [Handling events and context menu](http://6pac.github.io/SlickGrid/examples/example7-events.html)
   - [Highlighting and flashing cells](http://6pac.github.io/SlickGrid/examples/example14-highlighting.html)
   - [Adding some formatting](http://6pac.github.io/SlickGrid/examples/example2-formatters-event.html)
+  - ... and a lot more
 
-We now removed jQueryUI from most Examples, however there are still some of them that still uses jQueryUI and like we said earlier you can still use jQueryUI if you wish to, the only difference is that it's now totally optional. 
+We removed jQueryUI from most Examples, however there are still some of them that still uses jQueryUI and like we said earlier you can still use jQueryUI if you wish to, the only difference is that it becomes entirely optional. 
 
-That's all for now and now it's time to give it a try 🚀
+That's all for now and now it's time for you to give it a try 🚀
