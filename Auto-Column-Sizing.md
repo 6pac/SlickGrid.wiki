@@ -13,7 +13,7 @@ There is a very comprehensive example [here](http://6pac.github.io/SlickGrid/exa
 The basic autosize modes, passed as a Slickgrid option, are as follows:
 
 - None: Don't autosize (return without doing anything)
-- Legacy: Use the legacy Slickgrid autosize algorithm
+- LegacyForceFit: Use the legacy Slickgrid autosize algorithm
 - IgnoreViewport: Size the columns without worrying about viewport width, so that if the columns are smaller than the viewport, there is empty space at the right, or if the columns are larger than the viewport, there is a scrollbar
 - FitColsToViewport: Fit the columns to the viewport by scaling or designating 'size to fit' columns that take up any remaining space in the viewport
 - FitViewportToCols: Change the viewport width to match the total column width
@@ -284,7 +284,7 @@ A named mode defining how width will be measured. The *canvas* feature of the br
 #### Legacy handling on initialisation
 
   - colAutosizeMode defaults to None
-  - option ```forceFitColumns: true``` will trigger ```colAutosizeMode=Legacy```, and trigger a console message warning of deprecation of the old option
+  - option ```forceFitColumns: true``` will trigger ```colAutosizeMode=LegacyForceFit```, and trigger a console message warning of deprecation of the old option
 
 #### Column width sizing strategy
 
@@ -319,7 +319,7 @@ For each column:
 1) colAutosizeMode: None
   - no change to column widths, exit immediately
 
-2) colAutosizeMode: Legacy
+2) colAutosizeMode: LegacyForceFit
   - legacy autosizing behaviour
 
 3) colAutosizeMode: IgnoreViewport
