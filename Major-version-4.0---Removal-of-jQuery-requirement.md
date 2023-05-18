@@ -1,15 +1,17 @@
 ## This is it SlickGrid is now jQuery free 🌊
 
-In our previous v3.0.0 (see [Migration to v3.0](https://github.com/6pac/SlickGrid/wiki/Major-version-3.0----Removal-of-jQueryUI-requirement-(replaced-by-SortableJS))) release, we dropped jQueryUI and now we are back at it and we dropped jQuery. There are multiple benefits to drop jQuery and go vanilla (aka native), the biggest advantages are:
+In our previous v3.0.0 release (see [Migration to v3.0](https://github.com/6pac/SlickGrid/wiki/Major-version-3.0----Removal-of-jQueryUI-requirement-(replaced-by-SortableJS))), we dropped jQueryUI and now we are back at it and we dropped jQuery. There are multiple benefits to drop jQuery and go vanilla (aka native), the biggest advantages are:
 1- it should provide slightly better performance
 2- build size should be smaller 
 
 However just a quick note on number 2, do not imagine that jQuery size is a full gain. Let me explain, jQuery does provide a lot of functions & utils and we had to replace some of these functions (like `extend`, `offset, `parents`, ...) in order to remove jQuery entirely, so in the end it is of course much smaller anyway but it's good to be aware of that SlickGrid core files got a bit bigger. In other words, if you are still using jQuery, it will be a bigger for you, but after you are dropping jQuery than it would be much smaller but not quite the size of jQuery, see the table below for comparison.
 
+We also dropped the `TreeColumns` from our internal code (thanks to @6pac), this came from the X-SlickGrid frozen feature and it caused a few issues in the past, so we decided to remove it. This will hopefully close issues and not create new ones.
+
 **See Migration below**
 
 ### Contributors
-A huge thanks to @MarkoBL for getting the ball rolling
+A huge thanks to @MarkoBL for getting the ball rolling, Marko did the first step of modifying all core files (all the files in the root). We went ahead and modified the rest (all Controls & Plugins), fixed a few bugs found and release a new version. 
 
 ### Size Comparisons
 
@@ -64,8 +66,10 @@ let callbackArgs = { "grid": _grid, "column": columnDef, "menu": menu };
 ```
 
 ### Final Note
-So for all these users that were avoiding SlickGrid because it required jQuery, please come back 😉
+So for all the users in the world that were avoiding SlickGrid because it required jQuery... please come back 😉
 
-Also a quick note, we are already looking at v5.0 which will hopefully provide ES6/ESM build and possibly TypeScript. At this moment it's all in the air, but it might come rather quickly (maybe even in just a couple months). So stay tuned for more. 
+Also a quick note, we are already looking at v5.0 which will hopefully provide ES6/ESM builds and possibly TypeScript, we've opened a new [Discussion - Possibly supporting ES6/ESM](https://github.com/6pac/SlickGrid/discussions/776). At this moment it's all in the air, but it might come rather quickly (maybe even in just a couple months or weeks). So stay tuned for more. 
 
-Please remember that this is an Open Source project, most of it is done in our spare time and we welcome any contributions. Also please be respectful and let's enjoy the new release 😄
+Please remember that this is an Open Source project, most of it is done in our spare time and we welcome any contributions. Also please be respectful and let's enjoy the new release 😄 
+
+If you have any problems with the new release, please open a new [Discussion](https://github.com/6pac/SlickGrid/discussions) or [Issue](https://github.com/6pac/SlickGrid/issues)
