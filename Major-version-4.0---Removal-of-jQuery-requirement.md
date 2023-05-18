@@ -20,7 +20,7 @@ A huge thanks to @MarkoBL for getting the ball rolling, Marko did the first step
 
 Below is a list of the typical SlickGrid files that you need to create a basic grid with Formatters and Editors. The file size comparison was done by looking at the size of the minified files (under `dist/` folder) and were simply pulled from the [unpkg](https://unpkg.com/browse/slickgrid@3.0.4/dist/) site.
 
-| filename | before | after | notes |
+| filename (all minified) | before | after | notes |
 |----------|--------|-------|-------|
 | [jQuery v3.7](https://jquery.com/) | 86Kb (or 274Kb uncompressed) | 0Kb | bye bye jQuery |
 | `slick.core.min.js` | 5.68Kb | 9.02Kb | |
