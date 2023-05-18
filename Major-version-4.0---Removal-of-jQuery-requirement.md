@@ -8,6 +8,8 @@ However just a quick note on number 2, do not imagine that jQuery size is a full
 
 We also dropped the `TreeColumns` from our internal code (thanks to @6pac), this came from the X-SlickGrid frozen feature and it caused a few issues in the past, so we decided to remove it. This will hopefully close issues and not create new ones.
 
+Finally we also did some Spring cleaning and closed a **lot** of old issues, a few of them were just no longer relevant and we fixed what we could (ie, some accessibility issues were fixed).
+
 **See Migration below**
 
 ### Contributors
@@ -41,8 +43,13 @@ The migration is quite simple and straightforward
 }
 ```
 
-2. `Slick.Editors.Date` got removed (because it was using jQueryUI), please use `Slick.Editors.Flatpickr` instead
+2. `Slick.Editors.Date` got removed completely (because it was using jQueryUI), just use `Slick.Editors.Flatpickr` instead
 ```diff
+// make sure to include Flatpickr CSS/Script
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+// and use the Flatpickr Editors
 let columns = [
 - {id: "start", name: "Start", field: "start", minWidth: 60, editor: Slick.Editors.Date, sortable: true},
 + {id: "start", name: "Start", field: "start", minWidth: 60, editor: Slick.Editors.Flatpickr, sortable: true},
