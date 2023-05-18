@@ -46,8 +46,8 @@ The migration is quite simple and straightforward
 2. `Slick.Editors.Date` got removed completely (because it was using jQueryUI), just use `Slick.Editors.Flatpickr` instead
 ```diff
 // make sure to include Flatpickr CSS/Script
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
-<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
++ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
++ <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
 
 // and use the Flatpickr Editors
 let columns = [
