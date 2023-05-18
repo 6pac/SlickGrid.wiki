@@ -68,4 +68,4 @@ So for all these users that were avoiding SlickGrid because it required jQuery, 
 
 Also a quick note, we are already looking at v5.0 which will hopefully provide ES6/ESM build and possibly TypeScript. At this moment it's all in the air, but it might come rather quickly (maybe even in just a couple months). So stay tuned for more. 
 
-Please remember that this is an Open Source project, most of it is done in our spare time and we welcome any contributions. 
+Please remember that this is an Open Source project, most of it is done in our spare time and we welcome any contributions. Also please be respectful and let's enjoy the new release 😄
