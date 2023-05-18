@@ -29,7 +29,7 @@ Below is a list of the typical SlickGrid files that you need to create a basic g
 | `slick.formatters.min.js` | 0.84Kb | 0.84Kb | |
 | `slick.grid.min.js` | 110Kb | 73.7Kb | |
 | `slick.interactions.min.js` | 3.79Kb | 3.95Kb | |
-| Total | **237.91Kb** | **118.31Kb** | we saved 119.6Kb 🚀 |
+| Total | **237.91Kb** | **118.31Kb** | we saved **119.6Kb** 🚀 |
 
 ### Migration
 The migration is quite simple and straightforward
