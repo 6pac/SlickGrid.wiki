@@ -1,10 +1,11 @@
 ## This is it SlickGrid is now jQuery free 🌊
 
 In our previous v3.0.0 release (see [Migration to v3.0](https://github.com/6pac/SlickGrid/wiki/Major-version-3.0----Removal-of-jQueryUI-requirement-(replaced-by-SortableJS))), we dropped jQueryUI and now we are back at it and we dropped jQuery. There are multiple benefits to drop jQuery and go vanilla (aka native), the biggest advantages are:
-1- it should provide slightly better performance
-2- build size should be smaller 
 
-However just a quick note on number 2, do not imagine that jQuery size is a full gain. Let me explain, jQuery does provide a lot of functions & utils and we had to replace some of these functions (like `extend`, `offset, `parents`, ...) in order to remove jQuery entirely, so in the end it is of course much smaller anyway but it's good to be aware of that SlickGrid core files got a bit bigger. In other words, if you are still using jQuery, it will be a bigger for you, but after you are dropping jQuery than it would be much smaller but not quite the size of jQuery, see the table below for comparison.
+1. it should provide slightly better performance
+2. build size should be smaller 
+
+However just a quick note on number 2, it's true that jQuery is dropped but it's not a full gain in size. Let me explain, jQuery did provide a lot of functions & utils that were useful, so in order to remove jQuery entirely we had to replace some of these functions (like `extend`, `offset, `parents`, ...). So in the end it is of course much smaller when we factor in jQuery but it's good to be aware that some of SlickGrid core files got a bit bigger. In other words, if you are still using jQuery, it will be a bigger for you, it will be much smaller after dropping jQuery but not quite the size of jQuery itself, see the file size comparison table below for more info.
 
 We also dropped the `TreeColumns` from our internal code (thanks to @6pac), this came from the X-SlickGrid frozen feature and it caused a few issues in the past, so we decided to remove it. This will hopefully close issues and not create new ones.
 
