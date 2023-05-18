@@ -58,7 +58,7 @@ let columns = [
 
 3. SlickGrid events (**for most users there is nothing to change**)
   - `subscribe` are exactly the same, no changes required
-  - `notify` got changed and is now returning an `EventData` instead of returning a boolean value (or undefined). So, to get the returned value, you must now call a new `getReturnValue()` function.
+  - `notify` output got changed and it is now returning an `EventData` instance instead of returning a boolean value (or undefined). So, to get the returned value, you must now call a new `getReturnValue()` function.
 
 For example inside the Header Menu Plugin, we had to change our code with the following
 
