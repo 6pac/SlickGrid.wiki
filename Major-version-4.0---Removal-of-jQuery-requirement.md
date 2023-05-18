@@ -7,7 +7,7 @@ In our previous v3.0.0 release (see [Migration to v3.0](https://github.com/6pac/
 
 However just a quick note on number 2, it's true that jQuery is dropped but it's not a full gain in size. Let me explain, jQuery did provide a lot of functions & utils that were useful, so in order to remove jQuery entirely we had to replace some of these functions (like `extend`, `offset, `parents`, ...). So in the end it is of course much smaller when we factor in jQuery but it's good to be aware that some of SlickGrid core files got a bit bigger. In other words, if you are still using jQuery, it will be a bigger for you, it will be much smaller after dropping jQuery but not quite the size of jQuery itself, see the file size comparison table below for more info.
 
-We also dropped the `TreeColumns` from our internal code (thanks to @6pac), this came from the X-SlickGrid frozen feature and it caused a few issues in the past, so we decided to remove it. This will hopefully close issues and not create new ones.
+We also dropped the `TreeColumns` from our internal code (thanks to @6pac), this came from the X-SlickGrid frozen feature merge and it caused a few issues in the past, so we decided to remove it. This will hopefully close issues and not create new ones.
 
 Finally we also did some Spring cleaning and closed a **lot** of old issues, a few of them were just no longer relevant and we fixed what we could (ie, some accessibility issues were fixed).
 
@@ -29,7 +29,7 @@ Below is a list of the typical SlickGrid files that you need to create a basic g
 | `slick.formatters.min.js` | 0.84Kb | 0.84Kb | |
 | `slick.grid.min.js` | 110Kb | 73.7Kb | |
 | `slick.interactions.min.js` | 3.79Kb | 3.95Kb | |
-| Total | **237.91Kb** | **118.31Kb** | we saved **119.6Kb** 🚀 |
+| Total | **237.91Kb** | **118.31Kb** | we saved **119.6Kb** (about half the size) 🚀 |
 
 ### Migration
 The migration is quite simple and straightforward
