@@ -60,6 +60,8 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Using background post-rendering to add graphs](http://6pac.github.io/SlickGrid/examples/example10-async-post-render.html)
 * [Background post-rendering with async cleanup](http://6pac.github.io/SlickGrid/examples/example10a-async-post-render-cleanup.html)
 * [Auto scroll when dragging](http://6pac.github.io/SlickGrid/examples/example-auto-scroll-when-dragging.html)
+* [Grid with Hidden Columns](https://6pac.github.io/SlickGrid/examples/example-column-hidden.html)
+* [Frozen Grid with Hidden Columns](https://6pac.github.io/SlickGrid/examples/example-frozen-columns-and-column-group-hidden-col.html)
 
 ## Bootstrap, Dynamic Grids and Third Party component editors
 
