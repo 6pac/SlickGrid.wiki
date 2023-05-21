@@ -1,12 +1,9 @@
 # SlickGrid Current Master Repository
 
-NEW SlickGrid Website! https://slickgrid.net/
+There is a slickgrid website that provides an overview of the project and links to here: https://slickgrid.net/
 
 [download the latest SlickGrid official release](https://github.com/6pac/SlickGrid/releases)  
 [download the latest repo version](https://github.com/6pac/SlickGrid)
-
-*** NEWS FLASH ***
-The frozen column and row code has been integrated into this repo from the X-Slickgrid and JLynch repos.
 
 This is the acknowledged current master repository for SlickGrid since the MLeibman branch ceased being maintained.
 It builds on the current state of the mleibman/SlickGrid master branch, keeping libraries up to date and applying small,
@@ -19,6 +16,13 @@ Check out the [examples](https://github.com/6pac/SlickGrid/wiki/Examples) for ex
 Do you use SlickGrid? Add your site to the [[Used By]]!
 
 Want to show your appreciation?  Hit "Donate!" [here](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=michael%2eleibman%40gmail%2ecom&lc=US&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
+
+<h2>Recent Work</h2>
+
+- the jQueryUI dependency was removed, including the custom drag and drop libraries, and replaced with sortable.js
+- frozen rows and columns were implemented
+- the jQuery dependency has been removed
+- updating to node ES6
 
 <h2>What it is</h2>
 
@@ -44,11 +48,7 @@ Some highlights:
 
 <h3>Dependencies</h3>
 
-* jQuery
-* jQueryUI Sortable (optional, only if column reordering is enabled)
-* jquery.event.drag - http://threedubmedia.com/code/event/drag
-* jquery.event.drop - http://threedubmedia.com/code/event/drop  
- (the ThreeDub Media drag and drop libraries have been updated to support jQuery 1.x, 2.x and 3.x and have been updated to v2.3. this update was made by this project and is not supported externally)
+* SortableJs
 
 <h3>Documentation</h3>
 
