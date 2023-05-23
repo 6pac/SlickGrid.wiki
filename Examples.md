@@ -31,7 +31,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Grid column size to content](http://6pac.github.io/SlickGrid/examples/example-size-to-content.html)
 
 ## Styles
-Below is an alternative styling theme, credit goes to [Vue-Slimgrid](https://github.com/rob-white/vue-slimgrid#examplevue) project. This is mainly to show that you can change SlickGrid styles pretty easily
+Below is an alternative theme, credit goes to the [Vue-Slimgrid](https://github.com/rob-white/vue-slimgrid#examplevue) project. This is mainly to show that you can change SlickGrid styles pretty easily
 
 * [Grid Menu & Column Picker](https://6pac.github.io/SlickGrid/examples/example-grid-menu-slim-style.html)
 * [Context & Cell Menu](https://6pac.github.io/SlickGrid/examples/example-plugin-contextmenu-slim-style.html)
