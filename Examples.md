@@ -30,6 +30,14 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Grid auto-resize on browser resize](http://6pac.github.io/SlickGrid/examples/example15-auto-resize.html)
 * [Grid column size to content](http://6pac.github.io/SlickGrid/examples/example-size-to-content.html)
 
+## Styles
+Below is an alternative styling theme, credit goes to [Vue-Slimgrid](https://github.com/rob-white/vue-slimgrid#examplevue) project. This is mainly to show that you can change SlickGrid styles pretty easily
+
+* [Grid Menu & Column Picker](https://6pac.github.io/SlickGrid/examples/example-grid-menu-slim-style.html)
+* [Context & Cell Menu](https://6pac.github.io/SlickGrid/examples/example-plugin-contextmenu-slim-style.html)
+* [Editable Grid](https://6pac.github.io/SlickGrid/examples/example3-editing-slim-style.html)
+* [Grid with DataView](https://6pac.github.io/SlickGrid/examples/example4-model-slim-style.html)
+
 ## Data-Centric
 
 * [Implementing a totals row via a data provider](http://6pac.github.io/SlickGrid/examples/example-totals-via-data-provider.html)
