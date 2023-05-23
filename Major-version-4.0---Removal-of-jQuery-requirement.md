@@ -36,8 +36,14 @@ Below is a list of the typical SlickGrid files that you typically need in order 
 
 Also for comparison sake, as described in [Major version 3.0](https://github.com/6pac/SlickGrid/wiki/Major-version-3.0----Removal-of-jQueryUI-requirement-(replaced-by-SortableJS)), we also dropped jQueryUI which was 237Kb, in other words in v2.x the same grid was about 477Kb (237Kb+240Kb) and today we are now at 118.3Kb, so it's quite a drop in size 🎉 
 
+### New Style Theme 
+We also provided a new theme (see Examples [Styles](https://github.com/6pac/SlickGrid/wiki/Examples#styles) section), credit goes to [vue-slimgrid](https://github.com/rob-white/vue-slimgrid#examplevue) project. The main idea is to show that anyone can change SlickGrid styles very easily. Also if anyone is interested to provide a more modern theme, please feel free to contribute a pull request.
+
 ### Migration
+> **NOTE: before removing jQuery from your project, please make sure that your entire project works without jQuery (not just SlickGrid).**
+
 The migration is quite simple and straightforward, just follow these 3 simple steps:
+
 
 1. remove `jQuery` from your list of dependencies (or `<script>`)
 ```diff
