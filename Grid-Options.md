@@ -23,7 +23,7 @@ As included in the examples or described in stable releases:
 | enableColumnReorder | true||
 | enableRowReordering | null| **WARNING**: Not contained in SlickGrid 2.1, may be deprecated |
 | enableTextSelectionOnCells | false||
-| explicitInitialization | false | See: [Example: Explicit Initialization](http://6pac.github.com/SlickGrid/examples/example-explicit-initialization.html) |
+| explicitInitialization | false | See: [Example: Explicit Initialization](http://6pac.github.io/SlickGrid/examples/example-explicit-initialization.html) |
 | dataItemColumnValueExtractor | null | document me |
 | frozenBottom | false | document me | 
 | frozenColumn | -1 | freeze columns 0 = first column frozen 1 = first 2 columns etc. |
@@ -34,7 +34,7 @@ As included in the examples or described in stable releases:
 | fullWidthRows | false | Will expand the grid row div to the full width of the container, grid cell divs will remain aligned to the left (so the row div now takes in any blank space between the grid columns and the right boundary of the viewport) |
 | headerRowHeight | 25 ||
 | leaveSpaceForNewRows | false ||
-| multiColumnSort | false | See: [Example: Multi-Column Sort](http://6pac.github.com/SlickGrid/examples/example-multi-column-sort.html) |
+| multiColumnSort | false | See: [Example: Multi-Column Sort](http://6pac.github.io/SlickGrid/examples/example-multi-column-sort.html) |
 | multiSelect | true ||
 | rowHeight|25||
 | selectedCellCssClass | "selected" ||
