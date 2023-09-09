@@ -56,7 +56,7 @@ By using [esbuild](https://esbuild.github.io/) we can provide multiple new targe
 - <script src="slickgrid/slick.core.js"></script>
 - <script src="slickgrid/slick.grid.js"></script>
 
-<script type="module">
++ <script type="module">
 import {
   Editors,
   Formatters,
