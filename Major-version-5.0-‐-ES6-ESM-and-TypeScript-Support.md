@@ -72,6 +72,8 @@ import {
 } from 'slickgrid/dist/esm/index.js';
 ```
 
+---
+
 ### TypeScript Extendable
 Since we now use TypeScript, we can provide a few things for free, we now have Types (interfaces, types, ...) and it's also extendable (Class `extends`)
 
