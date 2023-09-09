@@ -57,17 +57,17 @@ By using [esbuild](https://esbuild.github.io/) we can provide multiple new targe
 - <script src="slickgrid/slick.grid.js"></script>
 
 + <script type="module">
-import {
-  Editors,
-  Formatters,
-  SlickGlobalEditorLock,
-  SlickRowSelectionModel,
-  SlickColumnPicker,
-  SlickDataView,
-  SlickGridPager,
-  SlickGrid,
-  Utils,
-} from 'slickgrid/dist/esm/index.js';
++ import {
++   Editors,
++   Formatters,
++   SlickGlobalEditorLock,
++   SlickRowSelectionModel,
++   SlickColumnPicker,
++   SlickDataView,
++   SlickGridPager,
++   SlickGrid,
++   Utils,
++ } from 'slickgrid/dist/esm/index.js';
 ```
 
 ---
