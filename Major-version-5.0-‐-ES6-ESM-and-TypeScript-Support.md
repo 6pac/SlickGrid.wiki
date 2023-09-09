@@ -43,8 +43,8 @@ For users who still want to use standalone `<script>`, the migration is quite si
 + <script src="slickgrid/dist/browser/slick.grid.js"></script>
 ```
 or from CDN like [JsDelivr](https://www.jsdelivr.com/package/npm/slickgrid)
-```diff
-+ <script src="<script src="https://cdn.jsdelivr.net/npm/slickgrid@5.0.0/dist/browser/slick.core.min.js"></script>/dist/browser/slick.core.js"></script>
+```ts
+<script src="<script src="https://cdn.jsdelivr.net/npm/slickgrid@5.0.0/dist/browser/slick.core.min.js"></script>/dist/browser/slick.core.js"></script>
 ```
 
 #### ES6 / ESM (`cjs`, `esm`)
