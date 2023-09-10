@@ -17,7 +17,7 @@ Bringing ES6/ESM support closes our oldest issue [#41](https://github.com/6pac/S
 Using [esbuild](https://esbuild.github.io/) we were able to migrate to TypeScript which will provide us a lot of benefits
 - using TypeScript we can spot errors early before running the code
 - provide TS Types `.d.ts`
-- TypeScript extendable (see below for more examples)
+- TypeScript extendable (see [below](#typescript-extendable) for more examples)
    - we used `protected` everywhere (instead of `private`) 
    - we now also provide a few TS Generics on SlickGrid and SlickDataView
 
