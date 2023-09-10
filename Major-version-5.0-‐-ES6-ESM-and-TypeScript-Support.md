@@ -22,6 +22,29 @@ Using [esbuild](https://esbuild.github.io/) we were able to migrate to TypeScrip
    - we now also provide a few TS Generics on SlickGrid and SlickDataView
 
 ### Migration
+
+#### Deprecated code removed
+DataView `setAggregators` and `groupBy` methods were mark as deprecated many years ago and were replaced by `setGrouping`, so just make sure to use the newer `setGrouping` method.
+
+We also no longer need any of the `firebugx` code, so they were all removed.
+
+#### All images were replaced by SVGs
+All images (`.gif`, `.png`) were deleted and got replaced by a small subset of SVGs in pure CSS (with the `sgi` prefix for SlickGrid Icon) which can also be colorized via CSS. 
+
+We also use the technique that Anthony Fu, creator of [UnoCSS](https://unocss.dev/), his article [Reimagine Atomic CSS](https://antfu.me/posts/reimagine-atomic-css), was helpful to find how to easily colorize SVG with simple CSS.
+
+Some might ask, why use SVGs and not Data URI? You can read this article [Probably Don’t Base64 SVG](https://css-tricks.com/probably-dont-base64-svg/) to understand why SVG are simply better and much smaller than images or fonts.
+
+For example, if you were using images in DraggableGrouping (or any other plugins), you should replace all images by the new SlickGrid SVGs
+```diff
+const draggableGrouping = new Slick.DraggableGrouping({
+-  deleteIconImage:'../images/delete.png', 
+-  groupIconImage: '../images/column-grouping.png',
++  deleteIconCssClass: 'sgi sgi-close',
++  groupIconCssClass: 'sgi sgi-drag-vertical'
+});
+```
+
 #### Draggable Grouping
 Since we migrated to TypeScript and we no longer use global `var` usage, there is a small change to do on the `DraggableGrouping` and it now must be binded to the plugin instance.
 ```diff
@@ -32,6 +55,7 @@ const gridOptions = {
     createPreHeaderPanel: true,
     showPreHeaderPanel: true,
     preHeaderPanelHeight: 25,
+}
 ```
 
 #### Standalone scripts (`iife`)
@@ -68,12 +92,49 @@ By using [esbuild](https://esbuild.github.io/) we can provide multiple new targe
 +   SlickGrid,
 +   Utils,
 + } from 'slickgrid/dist/esm/index.js';
+
+const grid = new SlickGrid('#myGrid', dataView, columns, options);
+```
+
+#### Styling
+With the new SlickGrid Alpine Theme we needed an extra (but optional) CSS class to identify the grid container, we opted to use `slickgrid-container` and you might want to add it to your grids. This extra container CSS class is optional but some of the styling might not show up correctly this class is missing. 
+
+For example, the grid border outline requires this container class to show the border correctly
+```diff
+- <div id="myGrid" style="width:100%;height:500px;"></div>
++ <div id="myGrid" class="slick-container" style="width:100%;height:500px;"></div>
 ```
 
 ---
 
 ### TypeScript Extendable
-Since we now use TypeScript, we can provide a few things for free, we now have Types (interfaces, types, ...) and it's also extendable (Class `extends`)
+Since we now use TypeScript, we can provide a few things for free, we now have Types (interfaces, types, ...), Generics and it's also extendable as shown below.
+
+##### SlickGrid & SlickDataView Generics
+We provide optional TS Generics of your dataContext item on the SlickGrid and/or SlickDataView so that you calling any methods from them will automatically have the interface of your dataContext item.
+```ts
+import { SlickGrid, SlickDataView } from 'slickgrid';
+
+interface User {
+  firstName: string;
+  lastName: string;
+  age: number;
+}
+// Generics on SlickGrid
+const grid = new SlickGrid<User>('#myGrid', data, columns, options);
+const item = grid.getDataItem(0); // item will be User TS type
+
+// or Generics on SlickDataView
+const dataView = new SlickDataView<User>();
+const grid = new SlickGrid('#myGrid', dataView, columns, options);
+const item = dataView.getItemByIdx(0); // item will be User TS type
+```
+
+There are actually 3 optional Generics on the SlickGrid, but you will rarely use the last 2. The 1st Generic is the item type, the 2nd is if you want to extend the `Column` interface and finally the 3rd and last Generic is you want to extend the `GridOption` interface (these extra Generics were mainly added for Slickgrid-Universal since this library also has extra Column & GridOption properties)
+
+
+##### Class `extends`
+We use `protected` (instead of `private`) across all our TypeScript code so you can easily `extends` any of these TS classes if you wish to customize or add extra methods to any of the SlickGrid classes (not just core files but also Controls and Plugins as well).
 
 ```ts
 // for example let's extend Slick DataView
@@ -96,5 +157,6 @@ class CustomSlickDataView  extends SlickDataView {
 }
 
 // use our new extended DataView
-const dv = new SlickDataView();
+const dv = new CustomSlickDataView();
+dv.onDestroy.subscribe(() => console.log('DataView destroyed'));
 ```
