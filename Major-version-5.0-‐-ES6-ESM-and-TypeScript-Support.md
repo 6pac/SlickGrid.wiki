@@ -1,20 +1,20 @@
 ## Welcome to the modern world 🌐 
 This new version is all about modernizing the project, it brings a ton of changes
+- Migrated to TypeScript build with Types (`d.ts`)
 - ES6 / ESM support while still providing standalone scripts
-- TypeScript build and Types (`d.ts`)
 - New Modern Alpine Theme with possible customization via SASS and CSS variables 
 - Replaced all images with a small subset of SVGs that can also be colorized via CSS
 
-With this new version release, it pretty much completes our journey into modernizing the project and with that said, we do not expect any more major versions for the foreseeable future. 
+With this new version release, we can now say that it pretty much completes our journey into modernizing the project and no more major versions are expected at least for the foreseeable future. 
 
 #### ES6 / ESM
-Bringing ES6/ESM support closes our oldest issue [#41](https://github.com/6pac/SlickGrid/issues/41) while still providing standalone scripts. However please note that we needed a folder restructuring and users will have to change their script imports to the `dist/` folder. We achieved this by using [esbuild](https://esbuild.github.io/) and providing multiple builds
-- `iife` to still provide standalone `<script>` that SlickGrid provided for years
-- `cjs` for CommonJS build for NodeJS legacy loading using `require(...)`, located under `dist/cjs`
+Bringing ES6/ESM support closes our oldest issue [#41](https://github.com/6pac/SlickGrid/issues/41) while still providing standalone scripts. However please note that in order to support this new rewrite, we needed a folder restructuring and users will have to change their script imports to the `dist/` folder. We achieved this by using [esbuild](https://esbuild.github.io/) and providing multiple build targets
+- `iife` to still provide standalone `<script>` that SlickGrid provided for years (located under `dist/browser`)
+- `cjs` for CommonJS build for NodeJS legacy loading using `require(...)` (located under `dist/cjs`)
 - `esm` for ES6/ESM support which will give us [Tree Shaking](https://developer.mozilla.org/en-US/docs/Glossary/Tree_shaking) support (located under `dist/esm`)
 
 #### TypeScript
-Using [esbuild](https://esbuild.github.io/) we were able to migrate to TypeScript which will provide us a lot of benefits
+Using [esbuild](https://esbuild.github.io/), which supports TypeScrit out of the box, we were able to migrate to TypeScript which provide us a lot of benefits
 - using TypeScript we can spot errors early before running the code
 - provide TS Types `.d.ts`
 - TypeScript extendable (see [below](#typescript-extendable) for more examples)
@@ -26,12 +26,11 @@ Using [esbuild](https://esbuild.github.io/) we were able to migrate to TypeScrip
 #### Deprecated code removed
 DataView `setAggregators` and `groupBy` methods were mark as deprecated many years ago and were replaced by `setGrouping`, so just make sure to use the newer `setGrouping` method.
 
-We also no longer need any of the `firebugx` code, so they were all removed.
+We also no longer need any of the `firebugx` code since browser developer console have improved a lot, so all `firebugx` code were removed.
 
 #### All images were replaced by SVGs
-All images (`.gif`, `.png`) were deleted and got replaced by a small subset of SVGs in pure CSS (with the `sgi` prefix for SlickGrid Icon) which can also be colorized via CSS. 
-
-We also use the technique that Anthony Fu, creator of [UnoCSS](https://unocss.dev/), his article [Reimagine Atomic CSS](https://antfu.me/posts/reimagine-atomic-css), was helpful to find how to easily colorize SVG with simple CSS.
+All images (`.gif`, `.png`) were deleted and replaced by a small subset of SVGs in pure CSS (with the `sgi` prefix for Slick Grid Icons) which can also be colorized via CSS. 
+> We also use the technique that Anthony Fu, creator of [UnoCSS](https://unocss.dev/), his article [Reimagine Atomic CSS](https://antfu.me/posts/reimagine-atomic-css), was helpful to find how to easily colorize SVG with simple CSS.
 
 Some might ask, why use SVGs and not Data URI? You can read this article [Probably Don’t Base64 SVG](https://css-tricks.com/probably-dont-base64-svg/) to understand why SVG are simply better and much smaller than images or fonts.
 
@@ -72,9 +71,9 @@ or from CDN like [JsDelivr](https://www.jsdelivr.com/package/npm/slickgrid)
 ```
 
 #### ES6 / ESM (`cjs`, `esm`)
-By using [esbuild](https://esbuild.github.io/) we can provide multiple new targets (`iife` for standalone scripts and `cjs`, `esm`) and the last 2 are the new ones for the project. 
+By using [esbuild](https://esbuild.github.io/) we can provide multiple new targets (`iife` shown above and `cjs`, `esm`) and the last 2 are the new ones for the project which allows us to close our oldest issue [#41](https://github.com/6pac/SlickGrid/issues/41) 
 
-> **Note** all core files and plugins now have the `Slick` prefix (i.e. `SlickGrid`, `SlickDataView`, `SlickColumnPicker`, ...) with some exceptions (`Aggregators`, `Editors`, `Formatters` and all enums like `ColAutosizeMode`, `RowSelectionMode`, ...)
+> **Note** all core files and plugins are exported with the `Slick` prefix (i.e. `SlickGrid`, `SlickDataView`, `SlickColumnPicker`, ...) with some exceptions (`Aggregators`, `Editors`, `Formatters` and all enums like `ColAutosizeMode`, `RowSelectionMode`, ...)
 
 ```diff
 - <script src="slickgrid/slick.core.js"></script>
@@ -101,7 +100,7 @@ By using [esbuild](https://esbuild.github.io/) we can provide multiple new targe
 ```
 
 #### Styling
-With the new SlickGrid Alpine Theme we needed an extra (but optional) CSS class to identify the grid container, we opted to use `slickgrid-container` and you might want to add it to your grids. This extra container CSS class is optional but some of the styling might not show up correctly this class is missing. 
+With the new SlickGrid Alpine Theme, if you are using it, we needed an extra (but optional) CSS class to identify the grid div container, we opted to use `slickgrid-container` and you might want to add it to your grids. This extra container CSS class is optional but some of the styling might not show up correctly this class is missing. 
 
 For example, the grid border outline requires this container class to show the border correctly
 ```diff
@@ -109,13 +108,20 @@ For example, the grid border outline requires this container class to show the b
 + <div id="myGrid" class="slick-container" style="width:100%;height:500px;"></div>
 ```
 
+### Other Ports / Platforms
+Below is a list of other ports that uses this SlickGrid fork and could be used when developing for specific platforms
+- [Slickgrid-Universal](https://github.com/ghiscoding/slickgrid-universal)
+- [Angular-Slickgrid](https://github.com/ghiscoding/Angular-Slickgrid)
+- [Aurelia-Slickgrid](https://github.com/ghiscoding/aurelia-slickgrid)
+- [Slickgrid-React](https://github.com/ghiscoding/slickgrid-react)
+
 ---
 
 ### TypeScript Extendable
-Since we now use TypeScript, we can provide a few things for free, we now have Types (interfaces, types, ...), Generics and it's also extendable as shown below.
+Since we now use TypeScript, we can provide a few things for free, we now have Types (interfaces, enums, types, ...), Generics and it's also extendable as shown below.
 
 ##### SlickGrid & SlickDataView Generics
-We provide optional TS Generics of your dataContext item on the SlickGrid and/or SlickDataView so that you calling any methods from them will automatically have the interface of your dataContext item.
+We added optional TS Generics to provide datacontext item interface on the SlickGrid and/or SlickDataView so that you can call any methods from them and automatically get associated datacontext item interface type for them.
 ```ts
 import { SlickGrid, SlickDataView } from 'slickgrid';
 
@@ -134,11 +140,10 @@ const grid = new SlickGrid('#myGrid', dataView, columns, options);
 const item = dataView.getItemByIdx(0); // item will be User TS type
 ```
 
-There are actually 3 optional Generics on the SlickGrid, but you will rarely use the last 2. The 1st Generic is the item type, the 2nd is if you want to extend the `Column` interface and finally the 3rd and last Generic is you want to extend the `GridOption` interface (these extra Generics were mainly added for Slickgrid-Universal since this library also has extra Column & GridOption properties)
-
+The SlickGrid class actually has 3 optional Generics, but you will rarely use the last 2. The 1st Generic is the item type (as shown above), the 2nd is if you want to extend the `Column` interface and finally the 3rd and last Generic is if you want to extend the `GridOption` interface (these extra Generics were mainly added for Slickgrid-Universal since that library also has extra Column & GridOption properties)
 
 ##### Class `extends`
-We use `protected` (instead of `private`) across all our TypeScript code so you can easily `extends` any of these TS classes if you wish to customize or add extra methods to any of the SlickGrid classes (not just core files but also Controls and Plugins as well).
+Since we opted to use `protected` (instead of `private`) across all our TypeScript code, it makes it easy to `extends` any of these TS classes whenever you wish to customize or add extra methods to any of the SlickGrid classes (not just core files but also Controls and Plugins as well).
 
 ```ts
 // for example let's extend Slick DataView
