@@ -5,7 +5,7 @@ This new version is all about modernizing the project, it brings a ton of change
 - New Modern Alpine Theme with possible customization via SASS and CSS variables 
 - Replaced all images with a small subset of SVGs that can also be colorized via CSS
 
-By releasing this new version, it now completes our journey to modernizing the project and we do not expect more major versions for the foreseeable future. 
+With this new version release, it pretty much completes our journey into modernizing the project and with that said, we do not expect any more major versions for the foreseeable future. 
 
 #### ES6 / ESM
 Bringing ES6/ESM support closes our oldest issue [#41](https://github.com/6pac/SlickGrid/issues/41) while still providing standalone scripts. However please note that we needed a folder restructuring and users will have to change their script imports to the `dist/` folder. We achieved this by using [esbuild](https://esbuild.github.io/) and providing multiple builds
@@ -93,7 +93,11 @@ By using [esbuild](https://esbuild.github.io/) we can provide multiple new targe
 +   Utils,
 + } from 'slickgrid/dist/esm/index.js';
 
-const grid = new SlickGrid('#myGrid', dataView, columns, options);
+- const dv = new Slick.DataView();
+- const grid = new Slick.Grid('#myGrid', dv, columns, options);
+
++ const dv = new SlickDataView();
++ const grid = new SlickGrid('#myGrid', dataView, columns, options);
 ```
 
 #### Styling
