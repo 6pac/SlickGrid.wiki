@@ -9,9 +9,9 @@ With this new version release, we can now say that it pretty much completes our 
 
 #### ES6 / ESM
 Bringing ES6/ESM support closes our oldest issue [#41](https://github.com/6pac/SlickGrid/issues/41) while still providing standalone scripts. However please note that in order to support this new rewrite, we needed a folder restructuring and users will have to change their script imports to the `dist/` folder. We achieved this by using [esbuild](https://esbuild.github.io/) and providing multiple build targets
-- `iife` to still provide standalone `<script>` that SlickGrid provided for years (located under `dist/browser`)
-- `cjs` for CommonJS build for NodeJS legacy loading using `require(...)` (located under `dist/cjs`)
-- `esm` for ES6/ESM support which will give us [Tree Shaking](https://developer.mozilla.org/en-US/docs/Glossary/Tree_shaking) support (located under `dist/esm`)
+- `iife` to still provide standalone `<script>` that SlickGrid provided for years (located under [`dist/browser`](https://github.com/6pac/SlickGrid/tree/next/dist/browser))
+- `cjs` for CommonJS build for NodeJS legacy loading using `require(...)` (located under [`dist/cjs`](https://github.com/6pac/SlickGrid/tree/next/dist/cjs))
+- `esm` for ES6/ESM support which will give us [Tree Shaking](https://developer.mozilla.org/en-US/docs/Glossary/Tree_shaking) support (located under [`dist/esm`](https://github.com/6pac/SlickGrid/tree/next/dist/esm))
 
 #### TypeScript
 Using [esbuild](https://esbuild.github.io/), which supports TypeScrit out of the box, we were able to migrate to TypeScript which provide us a lot of benefits
@@ -58,7 +58,7 @@ const gridOptions = {
 ```
 
 #### Standalone scripts (`iife`)
-For users who still want to use standalone `<script>`, the migration is quite simple and is all about updating your script locations. Using standalone scripts still provide user s with independent scripts like it always did (`slick.grid.js`, `plugins/slick.headermenu.js, ...) but from a different location `dist/browser/...` 
+For users who still want to use standalone `<script>`, the migration is quite simple and is all about updating your script locations. Using standalone scripts still provide user s with independent scripts like it always did (`slick.grid.js`, `plugins/slick.headermenu.js, ...) but from a different location [`dist/browser/...`](https://github.com/6pac/SlickGrid/tree/next/dist/browser)
 ```diff
 - <script src="slickgrid/slick.core.js"></script>
 - <script src="slickgrid/slick.grid.js"></script>
@@ -90,7 +90,7 @@ By using [esbuild](https://esbuild.github.io/) we can provide multiple new targe
 +   SlickGridPager,
 +   SlickGrid,
 +   Utils,
-+ } from 'slickgrid/dist/esm/index.js';
++ } from 'slickgrid/dist/esm';
 
 - const dv = new Slick.DataView();
 - const grid = new Slick.Grid('#myGrid', dv, columns, options);
