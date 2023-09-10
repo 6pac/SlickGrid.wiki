@@ -162,8 +162,6 @@ class CustomSlickDataView  extends SlickDataView {
 
   destroy() {
     super.destroy();
-
-    // add a new event
     this.onDestroy.notify();
   }
 }
