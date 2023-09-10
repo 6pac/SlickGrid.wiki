@@ -5,7 +5,7 @@ This new version is all about modernizing the project, it brings a ton of change
 - New Modern Alpine Theme with possible customization via SASS and CSS variables 
 - Replaced all images with a small subset of SVGs that can also be colorized via CSS
 
-With this new version release, we can now say that it pretty much completes our journey into modernizing the project and no more major versions are expected at least for the foreseeable future. 
+With this new version release, we can now say that it pretty much completes our journey into modernizing the project (that we started with v3 up to v5) and we do not expect any other major versions for the foreseeable future. 
 
 #### ES6 / ESM
 Bringing ES6/ESM support closes our oldest issue [#41](https://github.com/6pac/SlickGrid/issues/41) while still providing standalone scripts. However please note that in order to support this new rewrite, we needed a folder restructuring and users will have to change their script imports to the `dist/` folder. We achieved this by using [esbuild](https://esbuild.github.io/) and providing multiple build targets
