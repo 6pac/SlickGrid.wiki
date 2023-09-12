@@ -5,12 +5,12 @@ This new version is all about modernizing the project (for modern tool and moder
 - New Modern Alpine Theme with possible customization via SASS and/or CSS variables 
 - Replaced all images with a small subset of SVGs that can also be colorized via pure CSS
 
-With this latest version release, we can now say that our journey into modernizing the project is completed (which started with v3 up to v5) and we do not expect anymore major breaking versions for the foreseeable future. 
+With this latest version release, we can now say that our journey into modernizing the project is now mostly completed (which started with v3 up to v5) and so we do not expect anymore major breaking versions for the foreseeable future. 
 
 See [Migration](#migration) below or keep reading for more info
 
 #### ES6 / ESM
-Bringing ES6/ESM support was the main focus and it will close our oldest issue [#41](https://github.com/6pac/SlickGrid/issues/41) while still providing standalone scripts. However please note that in order to support this new rewrite, we needed a folder restructuring (all source files were moved to `src/` and all builds are now in `dist/`), which mean that every users will have to update their script imports to the `dist/[target]` folder. Also note that users will no longer be able to use any of the core file directly because they are now TypeScript files. 
+Bringing ES6/ESM support was the main focus and it will close our oldest issue [#41](https://github.com/6pac/SlickGrid/issues/41) while still providing standalone scripts. However please note that in order to support this new rewrite, we needed a folder restructuring (all source files were moved to `src/` and all builds are now in `dist/`), which mean that every users will have to update their script imports to the new `dist/[target]` folders. Also note that users will no longer be able to use any of the core file directly because they are now all TypeScript files. 
 
 We now use [esbuild](https://esbuild.github.io/) in order to support multiple build targets and new folder structure, we now have the following build output targets
 - `iife` to still provide standalone `<script>` that SlickGrid provided for years (located under [`dist/browser`](https://github.com/6pac/SlickGrid/tree/master/dist/browser))
@@ -107,13 +107,14 @@ By using [esbuild](https://esbuild.github.io/) we can provide multiple new targe
 ```
 
 #### Styling
-With the new SlickGrid Alpine Theme, if you are using it, we needed an extra (but optional) CSS class to identify the grid div container, we opted to use `slickgrid-container` and you might want to add it to your grids. This extra container CSS class is optional but some of the styling might not show up correctly this class is missing. 
+With the new SlickGrid Alpine Theme, if you are using it, we needed an extra (but optional) CSS class to identify the grid div container, we opted to use `slickgrid-container` and you might want to add it to your grids. This extra container CSS class is optional but some of the styling might not show up correctly when this class is missing. 
 
 For example, the grid border outline requires this container class to show the border correctly
 ```diff
 - <div id="myGrid" style="width:100%;height:500px;"></div>
 + <div id="myGrid" class="slick-container" style="width:100%;height:500px;"></div>
 ```
+We now also use CSS Flex for some part of the grid, like the column headers that could help in supporting RTL. 
 
 ### Other Ports / Platforms Available
 Below is a list of other ports which extends from this SlickGrid fork and could be used when developing for specific platforms
