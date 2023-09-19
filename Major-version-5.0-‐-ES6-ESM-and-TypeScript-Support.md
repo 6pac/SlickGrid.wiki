@@ -25,6 +25,9 @@ Using [esbuild](https://esbuild.github.io/), which supports TypeScrit out of the
    - we used `protected` everywhere (instead of `private`) 
    - we now also provide a few TS Generics on SlickGrid and SlickDataView
 
+#### Styling
+We have a new Alpine Theme which is now the default for most examples, if you wanted to compare both the classic (previous theme) and the new Alpine Theme, you could go to this new [ESM Example](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html) and toggle themes by using the button included in the demo.
+
 ### Contributions
 We welcome any new contributions, for example it shouldn't be too hard to add a dark Alpine theme and a contribution for it would be more than welcome. Please do remember that it is an Open Source project and most of this work is done in our spare time (for free) and we welcome any contributions but please be respectful. 
 
