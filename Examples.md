@@ -1,5 +1,8 @@
 This repo has significantly expanded the set of Examples from the mleibman repo
 
+## SlickGrid Extras
+* [SlickGrid icons](http://6pac.github.io/SlickGrid/examples/example-icons.html)
+
 ## ES6 / ESM
 * [Using a filtered data view to drive the grid](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html) (most comprehensive) 
 * [Interactive grouping and aggregates](http://6pac.github.io/SlickGrid/examples/example-grouping-esm.html)
