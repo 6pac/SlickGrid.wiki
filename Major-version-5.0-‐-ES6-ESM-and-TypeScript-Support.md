@@ -116,6 +116,28 @@ For example, the grid border outline requires this container class to show the b
 ```
 We now also use CSS Flex for some part of the grid, like the column headers that could help in supporting RTL. 
 
+##### CSS / SASS variables
+We now provide both CSS and SASS variables with the new Alpine Theme, both of them can be found under the `dist/css` or `dist/sass` folders. For example if you want to use SASS, you can import it. 
+
+###### with CSS
+```css
+// use the new Alpine Theme
+@import 'slickgrid/common/dist/styles/css/slick-alpine-theme.css';
+
+// use the old Classic Theme
+@import 'slickgrid/common/dist/styles/css/slick-alpine-theme.css';
+```
+
+###### with SASS
+```scss
+/* change any SASS variables before loading the theme */
+$alpine-font-size:  14px;
+$alpine-font-color: #111;
+
+// use the new Alpine Theme (currently only SASS theme available)
+@import 'slickgrid/common/dist/styles/sass/slick-alpine-theme.scss';
+```
+
 ### Other Ports / Platforms Available
 Below is a list of other ports which extends from this SlickGrid fork and could be used when developing for specific platforms
 - [Slickgrid-Universal](https://github.com/ghiscoding/slickgrid-universal)
