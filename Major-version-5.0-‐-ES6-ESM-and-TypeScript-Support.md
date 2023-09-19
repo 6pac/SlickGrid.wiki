@@ -122,6 +122,10 @@ We now also use CSS Flex for some part of the grid, like the column headers that
 ##### CSS / SASS variables
 We now provide both CSS and SASS variables with the new Alpine Theme, both of them can be found under the `dist/css` or `dist/sass` folders. For example if you want to use SASS, you can import it. 
 
+See available [SASS variables](https://github.com/6pac/SlickGrid/blob/master/src/styles/_variables.scss), also the CSS variable are named with the same name except that you would replace the `$` prefix with `--` (i.e.: for SASS `$alpine-font-size` and for CSS `--alpine-font-size`)
+
+> **Note** we use CSS Variable first with SASS variable as [fallback](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties#custom_property_fallback_values), this mean that if the user defines both CSS & SASS variable on the same name, in that case the CSS variable will win, however if a SASS variable is defined without a CSS variable then the SASS variable will be used
+
 ###### with CSS (located under [`dist/styles/css`](https://github.com/6pac/SlickGrid/tree/master/dist/styles/css))
 ```css
 // use the new Alpine Theme
