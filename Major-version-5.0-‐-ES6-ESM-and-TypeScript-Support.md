@@ -2,15 +2,15 @@
 This new version is all about modernizing the project (for modern tooling and a modern look), it brings a ton of changes, mainly:
 - Migrated to TypeScript build which also provides Types (`d.ts`)
 - ES6 / ESM support while still providing standalone scripts
-- New Modern Alpine Theme with possible customization via SASS and/or CSS variables 
+- New Modern Alpine Theme with possible customization via SASS and/or CSS variables (inspired by Ag-Grid)
 - Replaced all images with a small subset of SVGs that can also be colorized via pure CSS (see [SlickGrid Icons](http://6pac.github.io/SlickGrid/examples/example-icons.html))
 
-With this latest version release, we can now say that our journey into modernizing the project is now, for the most part, completed (it started with v3 by removing jQueryUI, then jQuery and now v5) and with that said, we do not expect anymore major breaking versions for the foreseeable future. 
+With this latest version release, we can now say that our journey into modernizing the project is now, for the most part, completed (it started with v3 by removing jQueryUI, then removing jQuery in v4 and now v5) and with that said, we do not expect anymore major breaking versions for the foreseeable future. 
 
 **See [Migration](#migration) below for instructions or keep reading for more details about this release.**
 
 #### ES6 / ESM
-Bringing ES6/ESM support was the main focus of this release and it also closes our oldest issue [#41](https://github.com/6pac/SlickGrid/issues/41) while still providing standalone scripts for users who still prefer them. However please note that in order to support this new rewrite, we needed a folder restructuring (all source files were moved to [`src/`](https://github.com/6pac/SlickGrid/tree/master/src) and all builds are now in [`dist/`](https://github.com/6pac/SlickGrid/tree/master/src) with a new folder structure), which mean that every users will have to update their script imports to the new `dist/[target]` folders. Also note that all users will no longer be able to use any of the core file directly because they are now all written in TypeScript.
+Bringing ES6/ESM with TypeScript support was the main focus of this release and it also closes our oldest issue [#41](https://github.com/6pac/SlickGrid/issues/41) while still providing standalone scripts for users who still prefer them. However please note that in order to support this new rewrite, we needed a folder restructuring (all source files were moved to [`src/`](https://github.com/6pac/SlickGrid/tree/master/src) and all builds can be found under [`dist/`](https://github.com/6pac/SlickGrid/tree/master/src) with an entirely new folder structure), which mean that every users will have to update their script imports to the new `dist/[target]` folders in order to use SlickGrid. Also note that all users will no longer be able to use any of the core file directly since they are now all strictly written in TypeScript.
 
 We now use [esbuild](https://esbuild.github.io/) in order to support multiple build targets and the new folder structure, we now have the following build output targets
 - `iife` to still provide standalone `<script>` that SlickGrid provided for years (located under [`dist/browser`](https://github.com/6pac/SlickGrid/tree/master/dist/browser))
@@ -38,7 +38,7 @@ We welcome any new contributions, for example it shouldn't be too hard to add a 
 #### Deprecated code removed
 DataView `setAggregators` and `groupBy` methods were mark as deprecated many years ago and were replaced by `setGrouping`, so just make sure to use the newer `setGrouping` method.
 
-We also no longer need any of the `firebugx` code, and was removed, since browser developer console have improved a lot
+We also no longer need any of the `firebugx` code, and that was removed, since browser developer console have improved a lot in the past few years
 
 #### All images were replaced by SVGs
 All images (`.gif`, `.png`, ...) were deleted and replaced by a small subset of SVGs icons in pure CSS (icons are prefixed with `sgi` keyword for "Slick Grid Icons") which can also be colorized via CSS (see [SlickGrid Icons](http://6pac.github.io/SlickGrid/examples/example-icons.html) page). 
@@ -57,7 +57,7 @@ const draggableGrouping = new Slick.DraggableGrouping({
 ```
 
 #### Draggable Grouping
-Since we migrated to TypeScript classes and no longer use global `var` and that caused a scope issue with the `DraggableGrouping` plugin, so you will have to add a `.bind()` on the plugin instance to point to the correct scope.
+Since we migrated to TypeScript classes and no longer use global `var`, that caused a scope issue with the `DraggableGrouping` plugin, so you will need to add a `.bind(...)` on the plugin instance to point to the correct scope.
 ```diff
 const draggableGrouping = new Slick.DraggableGrouping();
 const gridOptions = {
@@ -87,7 +87,7 @@ By using [esbuild](https://esbuild.github.io/) we can provide multiple new targe
 
 > **Note** all core files and plugins are exported with the `Slick` prefix (i.e. `SlickGrid`, `SlickDataView`, `SlickColumnPicker`, ...) with some exceptions (`Aggregators`, `Editors`, `Formatters` and all enums like `ColAutosizeMode`, `RowSelectionMode`, ...)
 
-For a demo, you can take a look at this [ESM - Example 4](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html)
+For a demo, you can take a look at this [ESM - Example 4](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html) or the awesome new [Realtime Trading - High Frequency Update](http://6pac.github.io/SlickGrid/examples/example-trading-esm.html) demo
 
 ```diff
 - <script src="slickgrid/slick.core.js"></script>
@@ -104,7 +104,7 @@ For a demo, you can take a look at this [ESM - Example 4](http://6pac.github.io/
 +   SlickGridPager,
 +   SlickGrid,
 +   Utils,
-+ } from 'slickgrid/dist/esm';
++ } from 'slickgrid';
 
 - const dv = new Slick.DataView();
 - const grid = new Slick.Grid('#myGrid', dv, columns, options);
