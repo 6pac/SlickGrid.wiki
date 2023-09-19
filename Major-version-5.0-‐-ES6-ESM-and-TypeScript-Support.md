@@ -1,13 +1,13 @@
 ## Welcome to the modern world 🌐 
-This new version is all about modernizing the project (for modern tool and modern look), it brings a ton of changes
+This new version is all about modernizing the project (for modern tooling and a modern look), it brings a ton of changes, mainly:
 - Migrated to TypeScript build with Types (`d.ts`)
 - ES6 / ESM support while still providing standalone scripts
 - New Modern Alpine Theme with possible customization via SASS and/or CSS variables 
 - Replaced all images with a small subset of SVGs that can also be colorized via pure CSS
 
-With this latest version release, we can now say that our journey into modernizing the project is now mostly completed (which started with v3 up to v5) and so we do not expect anymore major breaking versions for the foreseeable future. 
+With this latest version release, we can now say that our journey into modernizing the project is now, for the most part, completed (it started with v3 by removing jQueryUI, then jQuery and now v5) and with that said, we do not expect anymore major breaking versions for the foreseeable future. 
 
-See [Migration](#migration) below or keep reading for more info
+**See [Migration](#migration) below for instructions or keep reading for more details about this release.**
 
 #### ES6 / ESM
 Bringing ES6/ESM support was the main focus and it will close our oldest issue [#41](https://github.com/6pac/SlickGrid/issues/41) while still providing standalone scripts. However please note that in order to support this new rewrite, we needed a folder restructuring (all source files were moved to `src/` and all builds are now in `dist/`), which mean that every users will have to update their script imports to the new `dist/[target]` folders. Also note that users will no longer be able to use any of the core file directly because they are now all TypeScript files. 
@@ -36,7 +36,7 @@ DataView `setAggregators` and `groupBy` methods were mark as deprecated many yea
 We also no longer need any of the `firebugx` code, and was removed, since browser developer console have improved a lot
 
 #### All images were replaced by SVGs
-All images (`.gif`, `.png`, ...) were deleted and replaced by a small subset of SVGs in pure CSS (with the `sgi` prefix for Slick Grid Icons) which can also be colorized via CSS. 
+All images (`.gif`, `.png`, ...) were deleted and replaced by a small subset of SVGs icons in pure CSS (icons are prefixed with `sgi` keyword for "Slick Grid Icons") which can also be colorized via CSS. 
 > We used the technique that Anthony Fu, creator of [UnoCSS](https://unocss.dev/), wrote in his article [Reimagine Atomic CSS](https://antfu.me/posts/reimagine-atomic-css), this article was very helpful to find how to easily colorize SVG with pure CSS.
 
 Some might ask, why use SVGs instead of maybe Data URI or something else? You can read this article [Probably Don’t Base64 SVG](https://css-tricks.com/probably-dont-base64-svg/) to understand why SVG are simply better and much smaller than images or fonts.
@@ -177,5 +177,5 @@ dv.onDestroy.subscribe(() => console.log('DataView was destroyed'));
 ```
 
 ### Final Note
-That's it, enjoy the lib and feel free to contribute to the project.
+That's it, enjoy the lib and feel free to contribute to the project. If you encounter any problems, create a new issue or Discussion.
 🚀 
