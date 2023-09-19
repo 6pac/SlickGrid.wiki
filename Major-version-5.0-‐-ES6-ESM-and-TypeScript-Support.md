@@ -128,10 +128,16 @@ See available [SASS variables](https://github.com/6pac/SlickGrid/blob/master/src
 
 ###### with CSS (located under [`dist/styles/css`](https://github.com/6pac/SlickGrid/tree/master/dist/styles/css))
 ```css
-// use the new Alpine Theme
+/* optional CSS variables can be used */
+:root {
+  --alpine-font-size:  14px;
+  --alpine-font-color: #111;
+}
+
+// import the new Alpine Theme
 @import 'slickgrid/common/dist/styles/css/slick-alpine-theme.css';
 
-// use the old Classic Theme
+// or import the old Classic Theme
 @import 'slickgrid/common/dist/styles/css/slick-alpine-theme.css';
 ```
 
