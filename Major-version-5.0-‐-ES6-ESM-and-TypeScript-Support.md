@@ -1,9 +1,9 @@
 ## Welcome to the modern world 🌐 
 This new version is all about modernizing the project (for modern tooling and a modern look), it brings a ton of changes, mainly:
-- Migrated to TypeScript build with Types (`d.ts`)
+- Migrated to TypeScript build which also provides Types (`d.ts`)
 - ES6 / ESM support while still providing standalone scripts
 - New Modern Alpine Theme with possible customization via SASS and/or CSS variables 
-- Replaced all images with a small subset of SVGs that can also be colorized via pure CSS
+- Replaced all images with a small subset of SVGs that can also be colorized via pure CSS (see [SlickGrid Icons](http://6pac.github.io/SlickGrid/examples/example-icons.html))
 
 With this latest version release, we can now say that our journey into modernizing the project is now, for the most part, completed (it started with v3 by removing jQueryUI, then jQuery and now v5) and with that said, we do not expect anymore major breaking versions for the foreseeable future. 
 
