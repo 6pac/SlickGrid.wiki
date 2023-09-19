@@ -68,7 +68,7 @@ const gridOptions = {
 ```
 
 #### Standalone scripts (`iife`)
-For users who still want to use standalone `<script>`, the migration is quite simple and you will simply to have to update script locations and that's about it. Using standalone scripts still provide users with independent scripts like it always did (`slick.grid.js`, `plugins/slick.headermenu.js, ...) but from a different location [`dist/browser/...`](https://github.com/6pac/SlickGrid/tree/master/dist/browser)
+For users who still want to use standalone `<script>`, the migration is quite simple and you will simply to have to update script locations and that's about it. Using standalone scripts still provide users with independent scripts like it always did (`slick.grid.js`, `plugins/slick.headermenu.js`, ...) but from a different location [`dist/browser/...`](https://github.com/6pac/SlickGrid/tree/master/dist/browser)
 ```diff
 - <script src="slickgrid/slick.core.js"></script>
 - <script src="slickgrid/slick.grid.js"></script>
@@ -122,7 +122,7 @@ We now also use CSS Flex for some part of the grid, like the column headers that
 ##### CSS / SASS variables
 We now provide both CSS and SASS variables with the new Alpine Theme, both of them can be found under the `dist/css` or `dist/sass` folders. For example if you want to use SASS, you can import it. 
 
-###### with CSS
+###### with CSS (located under [`dist/styles/css`](https://github.com/6pac/SlickGrid/tree/master/dist/styles/css))
 ```css
 // use the new Alpine Theme
 @import 'slickgrid/common/dist/styles/css/slick-alpine-theme.css';
@@ -131,7 +131,7 @@ We now provide both CSS and SASS variables with the new Alpine Theme, both of th
 @import 'slickgrid/common/dist/styles/css/slick-alpine-theme.css';
 ```
 
-###### with SASS
+###### with SASS (located under [`dist/styles/sass`](https://github.com/6pac/SlickGrid/tree/master/dist/styles/sass))
 ```scss
 /* change any SASS variables before loading the theme */
 $alpine-font-size:  14px;
