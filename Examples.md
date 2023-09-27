@@ -56,6 +56,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 
 * [Interactive grouping and aggregates](http://6pac.github.io/SlickGrid/examples/example-grouping.html)
 * [Adding tree functionality (expand/collapse) to the grid](http://6pac.github.io/SlickGrid/examples/example5-collapsing.html)
+* [Adding tree functionality with tree sorting](http://6pac.github.io/SlickGrid/examples/example5-collapsing-treeGrid-sort.html)
 * [Adding grouping using column dragging and dropping](http://6pac.github.io/SlickGrid/examples/example-draggable-grouping.html)
 * [Checkbox row selection with grouping and checkbox to select rows in group](http://6pac.github.io/SlickGrid/examples/example-grouping-checkbox-row-select.html)
 * [Row Group with dedicated Grouping Column](https://6pac.github.io/SlickGrid/examples/example-grouping-groupcolumn.html)
