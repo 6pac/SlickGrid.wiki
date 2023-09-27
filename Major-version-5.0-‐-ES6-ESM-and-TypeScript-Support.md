@@ -1,37 +1,37 @@
 ## Welcome to the modern world 🌐 
-This new version is all about modernizing the project (for modern tooling and a modern look), it brings a ton of changes, mainly:
+This new version is all about modernizing the project (for modern tooling and a modern look), it brings a lot of changes, mainly:
 - Migrated to TypeScript build which also provides Types (`d.ts`)
-- ES6 / ESM support while still providing standalone scripts
-- New Modern Alpine Theme with possible customization via SASS and/or CSS variables (inspired by Ag-Grid)
-- Replaced all images with a small subset of SVGs that can also be colorized via pure CSS (see [SlickGrid Icons](http://6pac.github.io/SlickGrid/examples/example-icons.html))
+- ES6 / ESM support while still providing standalone scripts (IIFE)
+- New Modern Alpine Theme (inspired by Ag-Grid) that can be customized via SASS and/or CSS variables
+- Replaced (removed) all images with a small subset of SVGs that can also be colorized via pure CSS (see [SlickGrid Icons](http://6pac.github.io/SlickGrid/examples/example-icons.html))
 
-With this latest version release, we can now say that our journey into modernizing the project is now, for the most part, completed (it started with v3 by removing jQueryUI, then removing jQuery in v4 and now v5) and with that said, we do not expect anymore major breaking versions for the foreseeable future. 
+With this latest version release, we can now say that our journey into modernizing the project is now, for the most part, completed (it started with v3 by removing jQueryUI, then removing jQuery in v4 and today v5) and with that said, we do not expect any major (aka breaking) versions for the foreseeable future... we're done!!! 
 
 **See [Migration](#migration) below for instructions or keep reading for more details about this release.**
 
 #### ES6 / ESM
-Bringing ES6/ESM with TypeScript support was the main focus of this release and it also closes our oldest issue [#41](https://github.com/6pac/SlickGrid/issues/41) while still providing standalone scripts for users who still prefer them. However please note that in order to support this new rewrite, we needed a folder restructuring (all source files were moved to [`src/`](https://github.com/6pac/SlickGrid/tree/master/src) and all builds can be found under [`dist/`](https://github.com/6pac/SlickGrid/tree/master/src) with an entirely new folder structure), which mean that every users will have to update their script imports to the new `dist/[target]` folders in order to use SlickGrid. Also note that all users will no longer be able to use any of the core file directly since they are now all strictly written in TypeScript.
+Bringing ES6/ESM with TypeScript support was the main focus of this release and it also closes our oldest issue [#41](https://github.com/6pac/SlickGrid/issues/41) while still providing standalone scripts for users who still prefer them. However please note that in order to support this new rewrite, we needed to change the folder structure (all source files were moved to [`src/`](https://github.com/6pac/SlickGrid/tree/master/src) and all builds now exist in the [`dist/`](https://github.com/6pac/SlickGrid/tree/master/src)), this also mean that every single users will have to update their script imports to the new `dist/[target]` folders in order to use SlickGrid. Also note that all users will no longer be able to use any of the core file directly since they are now TypeScript files.
 
 We now use [esbuild](https://esbuild.github.io/) in order to support multiple build targets and the new folder structure, we now have the following build output targets
 - `iife` to still provide standalone `<script>` that SlickGrid provided for years (located under [`dist/browser`](https://github.com/6pac/SlickGrid/tree/master/dist/browser) with ES2018 build target)
 - `cjs` for CommonJS build for NodeJS legacy loading using `require(...)` (located under [`dist/cjs`](https://github.com/6pac/SlickGrid/tree/master/dist/cjs) with ES2020 build target)
 - `esm` for ES6/ESM support which will give us [Tree Shaking](https://developer.mozilla.org/en-US/docs/Glossary/Tree_shaking) support (located under [`dist/esm`](https://github.com/6pac/SlickGrid/tree/master/dist/esm) with ES2020 build target)
 
-> **Note** I did a lot of research to make sure that we get the smallest possible builds for each build format types, for example I didn't want to have code that isn't used by the `iife` format but required for `esm` and vice versa (i.e. `import` are used by esm but not used at all in `iife`). It took me a while to find the best approach, I even asked on SO with this question: [esbuild hybrid plugin to bundle multiple files iife and single esm bundle](https://stackoverflow.com/questions/76428650/esbuild-hybrid-plugin-to-bundle-multiple-files-iife-and-single-esm-bundle) and opened an [issue](https://github.com/evanw/esbuild/issues/3162) on esbuild as well. Eventually made it all work with the smallest build sizes for all build types, woohoo 🚀
+> **Note** I did a lot of research to make sure that we get the smallest possible builds for each build formats, for example I did not want to have code that isn't used by the `iife` format but required for `esm` and vice versa (i.e. `import` are used by ESM but not at all used by `iife`). It took me a while to find the best approach, I even asked on SO with this question: [esbuild hybrid plugin to bundle multiple files iife and single esm bundle](https://stackoverflow.com/questions/76428650/esbuild-hybrid-plugin-to-bundle-multiple-files-iife-and-single-esm-bundle) and opened an [issue](https://github.com/evanw/esbuild/issues/3162) on esbuild as well. I eventually made it all work with the smallest build size possible for each build types, woohoo 🚀
 
 #### TypeScript
-Using [esbuild](https://esbuild.github.io/), which supports TypeScrit out of the box, we were able to migrate to TypeScript which provide us with a few benefits
-- using TypeScript we can spot errors early before shipping and running the code (we did actually spot a few small errors in the code)
+Using [esbuild](https://esbuild.github.io/), which supports TypeScript out of the box and providing us with a few benefits
+- using TypeScript we can spot errors early before publishing any new release and running the code (we did actually spot a few small errors in the code)
 - provide TS Types `.d.ts` (interfaces, enums, types, ...)
-- TypeScript extendable (see [below](#typescript-extendable) for more examples)
-   - we used `protected` everywhere (instead of `private`) 
-   - we now also provide a few TS Generics on SlickGrid and SlickDataView
+- TypeScript extendable (see [below](#typescript-extendable) for some examples)
+   - we used `protected` everywhere to make it easily extendable (instead of `private`) 
+   - we now also provide TS Generics to optionally define your items interface via `SlickGrid<TData>` and/or `SlickDataView<TData>`, which then flows to all SlickGrid/DataView sub-methods
 
 #### Styling
-We have a new Alpine Theme which is now the default for most examples, if you wanted to compare both the classic (previous theme) and the new Alpine Theme, you could go to this new [ESM Example](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html) and toggle themes by using the button included in the demo.
+We have a new Alpine Theme which is now the default for most examples (not all of them), if you wanted to compare both the classic (previous theme) and the new Alpine Theme, you could just go to this new [ESM Example](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html) and toggle the 2 themes by using associated theme buttons.
 
 ### Contributions
-We welcome any new contributions, for example it shouldn't be too hard to add a dark Alpine theme and a contribution for it would be more than welcome. Please do remember that it is an Open Source project and most of this work is done in our spare time (for free) and we welcome any contributions but please be respectful. 
+We welcome any new contributions, for example it shouldn't be too hard to add a dark Alpine theme and a contribution would be more than welcome. Please do remember that it is an Open Source project and most of this work is achieved in our spare time (for free) and so we welcome any contributions but please be respectful.
 
 ## Migration
 
@@ -57,7 +57,7 @@ const draggableGrouping = new Slick.DraggableGrouping({
 ```
 
 #### Draggable Grouping
-Since we migrated to TypeScript classes and no longer use global `var`, that caused a scope issue with the `DraggableGrouping` plugin, so you will need to add a `.bind(...)` on the plugin instance to point to the correct scope.
+Since we migrated to TypeScript Classes and no longer use global `var`, it caused a scope issue when using the `DraggableGrouping` plugin, so you will need to add a `.bind(...)` on the plugin instance to point to the correct scope.
 ```diff
 const draggableGrouping = new Slick.DraggableGrouping();
 const gridOptions = {
@@ -70,7 +70,7 @@ const gridOptions = {
 ```
 
 #### Standalone scripts (`iife`)
-For users who still want to use standalone `<script>`, the migration is quite simple and you will simply to have to update script locations and that's about it. Using standalone scripts still provide users with independent scripts like it always did (`slick.grid.js`, `plugins/slick.headermenu.js`, ...) but from a different location [`dist/browser/...`](https://github.com/6pac/SlickGrid/tree/master/dist/browser)
+For users who still want to use standalone `<script>`, the migration is quite simple and you will simply have to update script locations and that's about it. Using standalone scripts will keep providing users with independent scripts the same as before (`slick.grid.js`, `plugins/slick.headermenu.js`, ...) but from a different location [`dist/browser/...`](https://github.com/6pac/SlickGrid/tree/master/dist/browser)
 ```diff
 - <script src="slickgrid/slick.core.js"></script>
 - <script src="slickgrid/slick.grid.js"></script>
@@ -80,14 +80,15 @@ For users who still want to use standalone `<script>`, the migration is quite si
 or from CDN like [JsDelivr](https://www.jsdelivr.com/package/npm/slickgrid)
 ```ts
 <script src="<script src="https://cdn.jsdelivr.net/npm/slickgrid@5.0.0/dist/browser/slick.core.min.js"></script>/dist/browser/slick.core.js"></script>
+<script src="<script src="https://cdn.jsdelivr.net/npm/slickgrid@5.0.0/dist/browser/slick.grid.min.js"></script>/dist/browser/slick.core.js"></script>
 ```
 
 #### ES6 / ESM (`cjs`, `esm`)
-By using [esbuild](https://esbuild.github.io/) we can provide multiple new targets (`iife` shown above and `cjs`, `esm`) and the last 2 are the new ones for the project which allows us to close our oldest issue [#41](https://github.com/6pac/SlickGrid/issues/41) 
+By using [esbuild](https://esbuild.github.io/) we can provide multiple new targets (`iife` same as before and our new `cjs`, `esm`), the last 2 are the new ones for the project which allows us to close our oldest issue [#41](https://github.com/6pac/SlickGrid/issues/41) 
 
 > **Note** all core files and plugins are exported with the `Slick` prefix (i.e. `SlickGrid`, `SlickDataView`, `SlickColumnPicker`, ...) with some exceptions (`Aggregators`, `Editors`, `Formatters` and all enums like `ColAutosizeMode`, `RowSelectionMode`, ...)
 
-For a demo, you can take a look at this [ESM - Example 4](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html) or the awesome new [Realtime Trading - High Frequency Update](http://6pac.github.io/SlickGrid/examples/example-trading-esm.html) demo
+For a demo, you can take a look at this [ESM - Example 4](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html) or the new awesome demo for a [Realtime Trading - High Frequency Update](http://6pac.github.io/SlickGrid/examples/example-trading-esm.html)
 
 ```diff
 - <script src="slickgrid/slick.core.js"></script>
@@ -109,14 +110,15 @@ For a demo, you can take a look at this [ESM - Example 4](http://6pac.github.io/
 - const dv = new Slick.DataView();
 - const grid = new Slick.Grid('#myGrid', dv, columns, options);
 
+// the only difference is the "." which is removed, there's no more Slick namespace
 + const dv = new SlickDataView();
 + const grid = new SlickGrid('#myGrid', dataView, columns, options);
 ```
 
 #### Styling
-With the new SlickGrid Alpine Theme, if you are using it, we needed an extra (but optional) CSS class to identify the grid div container, we opted to use `slickgrid-container` and you might want to add it to your grids. This extra container CSS class is optional but some of the styling might not show up correctly when this class is missing. 
+With the new SlickGrid Alpine Theme, if you are using it, we needed an extra (but optional) CSS class to identify the grid div container, we opted to use `slickgrid-container` and even if it's optional, it's probably better to add it to your grids. This extra container CSS class is optional but some of the styling might not show up correctly without it.
 
-For example, the grid border outline requires this container class to show the border correctly
+For example, the grid border outline requires this container class to exist for showing the border correctly
 ```diff
 - <div id="myGrid" style="width:100%;height:500px;"></div>
 + <div id="myGrid" class="slick-container" style="width:100%;height:500px;"></div>
@@ -124,11 +126,11 @@ For example, the grid border outline requires this container class to show the b
 We now also use CSS Flex for some part of the grid, like the column headers that could help in supporting RTL. 
 
 ##### CSS / SASS variables
-We now provide both CSS and SASS variables with the new Alpine Theme, both of them can be found under the `dist/css` or `dist/sass` folders. For example if you want to use SASS, you can import it. 
+With the new Alpine Theme, we went all in and we also provide both CSS and SASS variables for easy customization, both of them can be found under the `dist/css` or `dist/sass` folders. For example if you want to use SASS, you can import it. 
 
 See available [SASS variables](https://github.com/6pac/SlickGrid/blob/master/src/styles/_variables.scss), also the CSS variable are named with the same name except that you would replace the `$` prefix with `--` (i.e.: for SASS `$alpine-font-size` and for CSS `--alpine-font-size`)
 
-> **Note** we use CSS Variable first with SASS variable as [fallback](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties#custom_property_fallback_values), this mean that if the user defines both CSS & SASS variable with the same name then the CSS variable will win, however if only a SASS variable is defined then the SASS variable will be used.
+> **Note** we use CSS Variable as the first choice with SASS variable as a [fallback](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties#custom_property_fallback_values), this mean that if the user is defining both a CSS & SASS variables using the same name, then the CSS variable will win because the SASS is a fallback, however if only a SASS variable is defined then the SASS variable will be used.
 
 ###### with CSS (located under [`dist/styles/css`](https://github.com/6pac/SlickGrid/tree/master/dist/styles/css))
 ```css
@@ -216,5 +218,8 @@ dv.onDestroy.subscribe(() => console.log('DataView was destroyed'));
 ```
 
 ### Final Note
-That's it, enjoy the lib and feel free to contribute to the project. If you encounter any problems, create a new issue or Discussion.
-🚀 
+That's it, enjoy the lib and feel free to contribute to the project. If you encounter any problems, create a new issue or a Discussion. Please remember to keep Questions for Stack Overflow, cheers 🍺🚀 
+
+If you feel quite happy about the new release ❤️, we would be happy to hear about your project (possibly post some print screens), you can tell us in this Discussion: 
+
+[Want to show us your project using our new v5? ... Show us!!!](https://github.com/6pac/SlickGrid/discussions/850)
