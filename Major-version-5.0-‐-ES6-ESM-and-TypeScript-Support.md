@@ -220,6 +220,7 @@ dv.onDestroy.subscribe(() => console.log('DataView was destroyed'));
 ### Final Note
 That's it, enjoy the lib and feel free to contribute to the project. If you encounter any problems, create a new issue or a Discussion. Please remember to keep Questions for Stack Overflow, cheers 🍺🚀 
 
-If you feel quite happy about the new release ❤️, we would be happy to hear about your project (possibly post some print screens), you can tell us in this Discussion: 
+## Quick Survey ✨
+We made a quick little poll for fun, it would be nice to hear from you, thanks for taking the time to participate 
 
-[Want to show us your project using our new v5? ... Show us!!!](https://github.com/6pac/SlickGrid/discussions/850)
+[What do you think was the most exciting change(s) for you?](https://github.com/6pac/SlickGrid/discussions/853)
