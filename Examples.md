@@ -28,6 +28,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 
 * [Using pre-compiled micro-templates to render cells](http://6pac.github.io/SlickGrid/examples/example8-alternative-display.html)
 * [Spreadsheet: cell range selection, copy'n'paste and Excel-style formula editor](http://6pac.github.io/SlickGrid/examples/example-spreadsheet.html)
+* [Spreadsheet using a DataView: cell range selection](http://6pac.github.io/SlickGrid/examples/example-spreadsheet-dataview.html)
 * [Spreadsheet: features of the previous example plus Excel compatible copy and paste](http://6pac.github.io/SlickGrid/examples/example-excel-compatible-spreadsheet.html)
 * [Spreadsheet: features of the previous example but using a DataView](http://6pac.github.io/SlickGrid/examples/example-excel-compatible-spreadsheet-dataview.html)
 * [No vertical scrolling (autoHeight)](http://6pac.github.io/SlickGrid/examples/example11-autoheight.html)
