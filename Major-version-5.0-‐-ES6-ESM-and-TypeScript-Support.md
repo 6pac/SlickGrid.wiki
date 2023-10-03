@@ -31,6 +31,23 @@ Using [esbuild](https://esbuild.github.io/), which supports TypeScript out of th
 
 > **Note** also make sure that your import is `from 'slickgrid';` not `slickgrid/*` since that can also cause issues. 
 
+Here's a quick example of how we can now use TypeScript with SlickGrid
+```ts
+// example.ts (TypeScript file)
+import { Column, GridOption, SlickDataView, SlickGrid } from 'slickgrid';
+
+let data: any[] = []; // you could type your data as well, and if you do then make sure to provide it as a Generic to SlickGrid (see below)
+let columns: Column[] = [{ id: 'firstName', name: 'First Name', field: 'firstName' }, /* ... */ ];
+let options: GridOption = { enableCellNavigation: true, /* ... */ };
+
+let grid = new SlickGrid('#myGrid', data, columns, options);
+// let grid = new SlickGrid<User>('#myGrid', data, columns, options); // or with a User provided to SlickGrid as Generic type
+
+// similarly for DataView
+let dataView = new SlickDataView({ inlineFilter: true });
+// let dataView = new SlickDataView<User>({ inlineFilter: true }); // same Generic can be used for your data model
+```
+
 #### Styling
 We have a new Alpine Theme which is now the default for most examples (not all of them), if you wanted to compare both the classic (previous theme) and the new Alpine Theme, you could just go to this new [ESM Example](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html) and toggle the 2 themes by using associated theme buttons.
 
