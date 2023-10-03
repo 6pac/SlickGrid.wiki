@@ -35,12 +35,12 @@ let columns: Column[] = [{ id: 'firstName', name: 'First Name', field: 'firstNam
 let options: GridOption = { enableCellNavigation: true, /* ... */ };
 
 let grid = new SlickGrid<User>('#myGrid', data, columns, options);
-const item = grid.getDataItem(0); // item is inferred to a User TS type
+const item = grid.getDataItem(0); // inferred as a User type
 
 // or similarly when using a DataView
 let dataView = new SlickDataView<User>({ inlineFilter: true });
 let grid = new SlickGrid<User>('#myGrid', dataView, columns, options);
-const item = grid.getDataItem(0); // item is inferred to a User TS type
+const item = dataView.getItemByIdx(0); // inferred as a User type
 ```
 
 ### Most exports start with the `Slick` prefix with some exceptions
