@@ -27,6 +27,10 @@ Using [esbuild](https://esbuild.github.io/), which supports TypeScript out of th
    - we used `protected` everywhere to make it easily extendable (instead of `private`) 
    - we now also provide TS Generics to optionally define your items interface via `SlickGrid<TData>` and/or `SlickDataView<TData>`, which then flows to all SlickGrid/DataView sub-methods
 
+> **Note** if you are using TypeScript and are saving it as a `.ts` file, then make sure to add types to your columns (i.e.: `let columns: Column[]`) or else you might get TypeScript error as shown in this [Stack Overflow](https://stackoverflow.com/questions/77224448/slickgrid-constructor-issue-with-columns-parameter). Adding the `GridOption` type is also a good idea to make sure that you use only valid options. 
+
+> **Note** also make sure that your import is `from 'slickgrid';` not `slickgrid/*` since that can also cause issues. 
+
 #### Styling
 We have a new Alpine Theme which is now the default for most examples (not all of them), if you wanted to compare both the classic (previous theme) and the new Alpine Theme, you could just go to this new [ESM Example](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html) and toggle the 2 themes by using associated theme buttons.
 
