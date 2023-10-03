@@ -14,6 +14,7 @@ SlickGrid Repo
 Jump Start
 * [[Examples]]
 * [[Package Managers]]
+* [[TypeScript-Examples]]
 
 Resources
 * [[API Reference]]
