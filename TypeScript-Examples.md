@@ -28,19 +28,19 @@ interface User {
   id: string;
   firstName: string;
   lastName: string;
-  age: number;
+  age?: number;
 }
 let data: User[] = [];
 let columns: Column[] = [{ id: 'firstName', name: 'First Name', field: 'firstName' }, /* ... */ ];
 let options: GridOption = { enableCellNavigation: true, /* ... */ };
 
 let grid = new SlickGrid<User>('#myGrid', data, columns, options);
-const item = grid.getDataItem(0); // item will be User TS type
+const item = grid.getDataItem(0); // item is inferred to a User TS type
 
 // or similarly when using a DataView
 let dataView = new SlickDataView<User>({ inlineFilter: true });
 let grid = new SlickGrid<User>('#myGrid', dataView, columns, options);
-const item = grid.getDataItem(0); // item will be User TS type
+const item = grid.getDataItem(0); // item is inferred to a User TS type
 ```
 
 ### Most exports start with the `Slick` prefix with some exceptions
