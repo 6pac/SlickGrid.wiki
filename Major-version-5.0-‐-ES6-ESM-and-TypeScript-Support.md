@@ -36,7 +36,7 @@ Here's a quick example of how we can now use TypeScript with SlickGrid
 // example.ts (TypeScript file)
 import { Column, GridOption, SlickDataView, SlickGrid } from 'slickgrid';
 
-let data: any[] = []; // you could type your data as well, and if you do then make sure to provide it as a Generic to SlickGrid (see below)
+let data: any[] = []; // or `data: User[] = [];` with a User interface  then provide it as a Generic to SlickGrid (see below)
 let columns: Column[] = [{ id: 'firstName', name: 'First Name', field: 'firstName' }, /* ... */ ];
 let options: GridOption = { enableCellNavigation: true, /* ... */ };
 
@@ -45,7 +45,7 @@ let grid = new SlickGrid('#myGrid', data, columns, options);
 
 // similarly for DataView
 let dataView = new SlickDataView({ inlineFilter: true });
-// let dataView = new SlickDataView<User>({ inlineFilter: true }); // same Generic can be used for your data model
+// let dataView = new SlickDataView<User>({ inlineFilter: true }); // same Generic can be used as data interface
 ```
 
 #### Styling
