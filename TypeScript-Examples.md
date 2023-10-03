@@ -18,8 +18,8 @@ let dataView = new SlickDataView({ inlineFilter: true });
 let grid = new SlickGrid('#myGrid', dataView, columns, options);
 ```
 
-### Basic Example with interface
-or even better by providing an interface to model your data
+### Basic Example with data interface
+or even better by providing an interface and add types to your data
 ```ts
 // example.ts (TypeScript file)
 import { Column, GridOption, SlickDataView, SlickGrid } from 'slickgrid';
