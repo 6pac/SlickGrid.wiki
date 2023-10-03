@@ -31,7 +31,7 @@ Using [esbuild](https://esbuild.github.io/), which supports TypeScript out of th
 
 > **Note** also make sure that your import is `from 'slickgrid';` not `slickgrid/*` since that can also cause issues. 
 
-Here's a quick example of how we can now use TypeScript with SlickGrid
+Here's a quick example of how we can now use TypeScript with SlickGrid (see [TypeScript Examples Wiki](https://github.com/6pac/SlickGrid/wiki/TypeScript-Examples) for more details)
 ```ts
 // example.ts (TypeScript file)
 import { Column, GridOption, SlickDataView, SlickGrid } from 'slickgrid';
