@@ -37,6 +37,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Column grouping](http://6pac.github.io/SlickGrid/examples/example-column-group.html)
 * [Grid auto-resize on browser resize](http://6pac.github.io/SlickGrid/examples/example15-auto-resize.html)
 * [Grid column size to content](http://6pac.github.io/SlickGrid/examples/example-size-to-content.html)
+* [Pivoting (read only)](http://6pac.github.io/SlickGrid/examples/example-pivot.html)
 
 ## Data-Centric
 
