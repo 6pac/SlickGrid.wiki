@@ -83,6 +83,13 @@ let callbackArgs = { "grid": _grid, "column": columnDef, "menu": menu };
 /* note again note that `notify` is rarely used by regular users of SlickGrid since most users will want to `subscribe` instead and that part did not change. */
 ```
 
+> **Note** since SortableJS is a hard dependency, you also need to make sure that you import it and you assign it to the `window` object (unless you load it through `<script>` if so then there's nothing to do). 
+
+```diff
++ import Sortable from 'sortablejs';
++ window.sortable = Sortable;
+```
+
 ### Final Note
 So for all the users in the world who were avoiding SlickGrid because it required jQuery... please come back 😉
 
