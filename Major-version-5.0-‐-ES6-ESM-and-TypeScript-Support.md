@@ -138,6 +138,13 @@ For a demo, you can take a look at this [ESM - Example 4](http://6pac.github.io/
 + const grid = new SlickGrid('#myGrid', dataView, columns, options);
 ```
 
+> **Note** since SortableJS is a hard dependency, you also need to make sure that you import it and you assign it to the `window` object (unless you load it through `<script>` if so then there's nothing to do). 
+
+```diff
++ import Sortable from 'sortablejs';
++ window.sortable = Sortable;
+```
+
 #### Styling
 With the new SlickGrid Alpine Theme, if you are using it, we needed an extra (but optional) CSS class to identify the grid div container, we opted to use `slickgrid-container` and even if it's optional, it's probably better to add it to your grids. This extra container CSS class is optional but some of the styling might not show up correctly without it.
 
