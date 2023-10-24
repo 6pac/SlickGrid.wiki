@@ -56,7 +56,16 @@ We welcome any new contributions, for example it shouldn't be too hard to add a 
 
 ## Migration
 
-#### Deprecated code removed
+#### Deprecated code
+Please note that to align all Menu plugins, we decided to rename all Menu plugins item array list as `commandItems`, changes are preferred but even then the previous names are still working and will only be removed in a future major version (if it ever happens), for now though we will show a console warning to the user. The changes to apply are the following:
+- Header Menu
+  - rename `items` to `commandItems`
+- Grid Menu
+  - rename `customItems` to `commandItems`
+  - rename `customTitle` to `commandTitle`
+
+
+#### Deprecated code & removed
 DataView `setAggregators` and `groupBy` methods were mark as deprecated many years ago and were replaced by `setGrouping`, so just make sure to use the newer `setGrouping` method.
 
 We also no longer need any of the `firebugx` code, and that was removed, since browser developer console have improved a lot in the past few years
