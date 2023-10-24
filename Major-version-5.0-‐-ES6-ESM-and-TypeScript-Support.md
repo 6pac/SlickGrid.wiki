@@ -57,7 +57,7 @@ We welcome any new contributions, for example it shouldn't be too hard to add a 
 ## Migration
 
 #### Deprecated code
-Please note that to align all Menu plugins, we decided to rename all Menu plugins item array list as `commandItems`, changes are preferred but even then the previous names are still working and will only be removed in a future major version (if it ever happens), for now though we will show a console warning to the user. The changes to apply are the following:
+Please note that to align all Menu plugins, we decided to rename all Menu plugins item array list as `commandItems`, changes are preferred but even then the previous names are still working and will only be removed in a future major version (if it ever happens), for now though we will show a console warning to the user. The changes are focused on 2 plugins only and are the following:
 - Header Menu
   - rename `items` to `commandItems`
 - Grid Menu
