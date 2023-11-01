@@ -147,7 +147,7 @@ For a demo, you can take a look at this [ESM - Example 4](http://6pac.github.io/
 + const grid = new SlickGrid('#myGrid', dataView, columns, options);
 ```
 
-> **Note** since SortableJS is a hard dependency, you also need to make sure that you import it and you assign it to the `window` object (unless you load it through `<script>` if so then there's nothing to do). 
+> **Note** since SortableJS is a hard dependency, you also need to make sure that you import it and you assign it to the `window` object (unless you load it through `<script>` if so then there's nothing to do). Another way would to be to configure it in your WebPack or Vite config to make it globally available. 
 
 ```diff
 + import Sortable from 'sortablejs';
