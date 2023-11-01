@@ -11,6 +11,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 ## Basic Use
 
 * [Basic use with configuration](http://6pac.github.io/SlickGrid/examples/example1-simple.html)
+* [Basic use within a shadow DOM tree](http://6pac.github.io/SlickGrid/examples/example1a-shadow-dom.html)
 * [Adding some formatting](http://6pac.github.io/SlickGrid/examples/example2-formatters.html)
 * [Handling events and context menu](http://6pac.github.io/SlickGrid/examples/example7-events.html)
 * [Highlighting and flashing cells](http://6pac.github.io/SlickGrid/examples/example14-highlighting.html)
@@ -73,6 +74,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Auto scroll when dragging](http://6pac.github.io/SlickGrid/examples/example-auto-scroll-when-dragging.html)
 * [Grid with Hidden Columns](https://6pac.github.io/SlickGrid/examples/example-column-hidden.html)
 * [Frozen Grid with Hidden Columns](https://6pac.github.io/SlickGrid/examples/example-frozen-columns-and-column-group-hidden-col.html)
+* [CSP Header (Content Security Policy](https://6pac.github.io/SlickGrid/examples/example-csp-header.html)
 
 ## Bootstrap, Dynamic Grids and Third Party component editors
 
