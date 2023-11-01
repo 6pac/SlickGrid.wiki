@@ -87,7 +87,7 @@ let callbackArgs = { "grid": _grid, "column": columnDef, "menu": menu };
 
 ```diff
 + import Sortable from 'sortablejs';
-+ window.sortable = Sortable;
++ window.Sortable = Sortable;
 ```
 
 ### Final Note
