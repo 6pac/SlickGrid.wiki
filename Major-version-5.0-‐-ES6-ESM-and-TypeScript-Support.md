@@ -151,7 +151,7 @@ For a demo, you can take a look at this [ESM - Example 4](http://6pac.github.io/
 
 ```diff
 + import Sortable from 'sortablejs';
-+ window.sortable = Sortable;
++ window.Sortable = Sortable;
 ```
 
 #### Styling
