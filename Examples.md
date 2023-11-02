@@ -6,7 +6,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 ## ES6 / ESM
 * [Using a filtered data view to drive the grid](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html) (most comprehensive) 
 * [Interactive grouping and aggregates](http://6pac.github.io/SlickGrid/examples/example-grouping-esm.html)
-* [Realtime Trading - High Frequency Update](http://6pac.github.io/SlickGrid/examples/example-trading-esm.html) (**new & must see demo**)
+* [Realtime Trading - High Frequency Update](http://6pac.github.io/SlickGrid/examples/example-trading-esm.html) (**must see demo**)
 
 ## Basic Use
 
@@ -45,7 +45,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Implementing a totals row via a data provider](http://6pac.github.io/SlickGrid/examples/example-totals-via-data-provider.html)
 * [Footer totals row](http://6pac.github.io/SlickGrid/examples/example-footer-totals.html)
 * [(most comprehensive) Using a filtered data view to drive the grid](http://6pac.github.io/SlickGrid/examples/example4-model.html)
-* [Optimizing DataView for 500'000 rows](http://6pac.github.io/SlickGrid/examples/example-optimizing-dataview.html)
+* [Optimizing DataView for 500,000 rows](http://6pac.github.io/SlickGrid/examples/example-optimizing-dataview.html)
 * [Optimizing DataView Updates](http://6pac.github.io/SlickGrid/examples/example-optimizing-updates.html)
 * [AJAX-loading data with search](http://6pac.github.io/SlickGrid/examples/example6-ajax-loading.html)
 * [AJAX-loading data, second example](http://6pac.github.io/SlickGrid/examples/example6-ajax-loading-yahoo.html)
