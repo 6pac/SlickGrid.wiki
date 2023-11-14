@@ -75,6 +75,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Grid with Hidden Columns](https://6pac.github.io/SlickGrid/examples/example-column-hidden.html)
 * [Frozen Grid with Hidden Columns](https://6pac.github.io/SlickGrid/examples/example-frozen-columns-and-column-group-hidden-col.html)
 * [CSP Header (Content Security Policy](https://6pac.github.io/SlickGrid/examples/example-csp-header.html)
+* [Filtered DataView with HTML Formatter - CSP Header (Content Security Policy)](https://6pac.github.io/SlickGrid/examples/example4-model-html-formatters.html)
 
 ## Bootstrap, Dynamic Grids and Third Party component editors
 
