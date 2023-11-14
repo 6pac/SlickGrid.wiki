@@ -15,7 +15,6 @@ Jump Start
 * [[Examples]]
 * [[Package Managers]]
 * [[TypeScript Examples]]
-* [[CSP Compliance]]
 
 Resources
 * [[API Reference]]
@@ -28,6 +27,7 @@ Resources
 * [[DataView Events]]
 * [[Providing data to the grid]]
 * [[Plugins & Third-party packages]]
+* [[CSP Compliance]]
 
 Learning
 * [[Grid Introduction]]
