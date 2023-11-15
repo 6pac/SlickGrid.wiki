@@ -29,3 +29,6 @@ const options = {
 const dataView = new SlickDataView({ useCSPSafeFilter: true });
 const grid = new SlickGrid('#myGrid', data, columns, options);
 ```
+
+### Custom Formatter using native HTML
+We now also allow passing native HTML Element to Custom Formatter instead of HTML string to avoid the use of `innerHTML` and stay CSP safe. We also have a new grid option named `enableHtmlRendering` which is enabled by default, when disabled it will not allow the use `innerHTML` hence will remain CSP safe. You can take a look at this new [Filtered DataView with HTML Formatter - CSP Header (Content Security Policy)](https://6pac.github.io/SlickGrid/examples/example4-model-html-formatters.html) example which uses this new approach.
