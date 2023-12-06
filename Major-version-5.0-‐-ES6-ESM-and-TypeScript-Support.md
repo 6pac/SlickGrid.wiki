@@ -2,7 +2,7 @@
 This new version is all about modernizing the project (for modern tooling and a modern look), it brings a lot of changes, mainly:
 - Migrated to TypeScript build which also provides Types (`d.ts`)
 - ES6 / ESM support while still providing standalone scripts (IIFE)
-- New Modern Alpine Theme (inspired by Ag-Grid) that can be customized via SASS and/or CSS variables
+- New Modern Alpine Theme (inspired by Ag-Grid) that can be customized via SASS and/or CSS variables (it's optional, you can still use the Classic theme)
 - Replaced (removed) all images with a small subset of SVGs that can also be colorized via pure CSS (see [SlickGrid Icons](http://6pac.github.io/SlickGrid/examples/example-icons.html))
 
 With this latest version release, we can now say that our journey into modernizing the project is now, for the most part, completed (it started with v3 by removing jQueryUI, then removing jQuery in v4 and today v5) and with that said, we do not expect any major (aka breaking) versions for the foreseeable future... we're done!!! 
@@ -66,9 +66,9 @@ Please note that to align all Menu plugins, we decided to rename all Menu plugin
 
 
 #### Deprecated code & removed
-DataView `setAggregators` and `groupBy` methods were mark as deprecated many years ago and were replaced by `setGrouping`, so just make sure to use the newer `setGrouping` method.
+DataView `setAggregators` and `groupBy` methods were mark as deprecated many years ago and were replaced by `setGrouping`, so just make sure to use the newer `setGrouping` method if you haven't already.
 
-We also no longer need any of the `firebugx` code, and that was removed, since browser developer console have improved a lot in the past few years
+We also no longer need any of the `firebugx` code, and that was removed, because all browsers improved their developer tools a lot in the past few years .
 
 #### All images were replaced by SVGs
 All images (`.gif`, `.png`, ...) were deleted and replaced by a small subset of SVGs icons in pure CSS (icons are prefixed with `sgi` keyword for "Slick Grid Icons") which can also be colorized via CSS (see [SlickGrid Icons](http://6pac.github.io/SlickGrid/examples/example-icons.html) page). 
