@@ -101,6 +101,9 @@ const gridOptions = {
 
 #### Standalone scripts (`iife`)
 For users who still want to use standalone `<script>`, the migration is quite simple and you will simply have to update script locations and that's about it. Using standalone scripts will keep providing users with independent scripts the same as before (`slick.grid.js`, `plugins/slick.headermenu.js`, ...) but from a different location [`dist/browser/...`](https://github.com/6pac/SlickGrid/tree/master/dist/browser)
+
+> **Note** it is very **important** that `slick.core.js` is imported **first** because that is the script that creates the `Slick` namespace. The order was maybe not important in the past, but it is today with our new builds.
+
 ```diff
 - <script src="slickgrid/slick.core.js"></script>
 - <script src="slickgrid/slick.grid.js"></script>
