@@ -7,6 +7,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Using a filtered data view to drive the grid](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html) (most comprehensive) 
 * [Interactive grouping and aggregates](http://6pac.github.io/SlickGrid/examples/example-grouping-esm.html)
 * [Realtime Trading - High Frequency Update](http://6pac.github.io/SlickGrid/examples/example-trading-esm.html) (**must see demo**)
+* [Web Component with PubSub Service](http://6pac.github.io/SlickGrid/examples/example-web-component-pubsub-esm.html)
 
 ## Basic Use
 
