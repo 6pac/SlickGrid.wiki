@@ -1,5 +1,6 @@
 ## Welcome to the modern world 🌐 
 This new version is all about modernizing the project (for modern tooling and a modern look), it brings a lot of changes, mainly:
+- Node 18 is required (since Node 16 is EOL since a few months)
 - Migrated to TypeScript build which also provides Types (`d.ts`)
 - ES6 / ESM support while still providing standalone scripts (IIFE)
 - New Modern Alpine Theme (inspired by Ag-Grid) that can be customized via SASS and/or CSS variables (it's optional, you can still use the Classic theme)
