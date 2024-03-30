@@ -159,7 +159,7 @@ For a demo, you can take a look at this [ESM - Example 4](http://6pac.github.io/
 ```
 
 #### Styling
-With the new SlickGrid Alpine Theme, if you are using it, we needed an extra (but optional) CSS class to identify the grid div container, we opted to use `slickgrid-container` and even though it is optional, it's probably better to add it to your grids. This extra container CSS class is optional but some of the styling from the new Alpine Theme might not show up correctly without it.
+With the new SlickGrid Alpine Theme, if you are using it, we needed an extra (but optional) CSS class to identify the grid div container, we opted to use `slick-container` and even though it is optional, it's probably better to add it to your grids. This extra container CSS class is optional but some of the styling from the new Alpine Theme might not show up correctly without it.
 
 For example, the grid border outline requires this container class to exist for showing the border correctly
 ```diff
