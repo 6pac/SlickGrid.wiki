@@ -187,7 +187,7 @@ See available [SASS variables](https://github.com/6pac/SlickGrid/blob/master/src
 @import 'slickgrid/common/dist/styles/css/slick-alpine-theme.css';
 
 // or import the old Classic Theme
-@import 'slickgrid/common/dist/styles/css/slick-alpine-theme.css';
+@import 'slickgrid/common/dist/styles/css/slick-default-theme.css';
 ```
 
 ###### with SASS (located under [`dist/styles/sass`](https://github.com/6pac/SlickGrid/tree/master/dist/styles/sass))
