@@ -147,7 +147,7 @@ For a demo, you can take a look at this [ESM - Example 4](http://6pac.github.io/
 - const grid = new Slick.Grid('#myGrid', dv, columns, options);
 
 // the only difference is the "." which is removed, there's no more Slick namespace
-+ const dv = new SlickDataView();
++ const dataView = new SlickDataView();
 + const grid = new SlickGrid('#myGrid', dataView, columns, options);
 ```
 
