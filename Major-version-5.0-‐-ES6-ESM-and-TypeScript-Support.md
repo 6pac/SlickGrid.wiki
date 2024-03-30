@@ -184,10 +184,10 @@ See available [SASS variables](https://github.com/6pac/SlickGrid/blob/master/src
 }
 
 // import the new Alpine Theme
-@import 'slickgrid/common/dist/styles/css/slick-alpine-theme.css';
+@import 'slickgrid/dist/styles/css/slick-alpine-theme.css';
 
 // or import the old Classic Theme
-@import 'slickgrid/common/dist/styles/css/slick-default-theme.css';
+@import 'slickgrid/dist/styles/css/slick-default-theme.css';
 ```
 
 ###### with SASS (located under [`dist/styles/sass`](https://github.com/6pac/SlickGrid/tree/master/dist/styles/sass))
@@ -197,7 +197,7 @@ $alpine-font-size:  14px;
 $alpine-font-color: #111;
 
 // use the new Alpine Theme (currently only SASS theme available)
-@import 'slickgrid/common/dist/styles/sass/slick-alpine-theme.scss';
+@import 'slickgrid/dist/styles/sass/slick-alpine-theme.scss';
 ```
 
 ### Other Ports / Platforms Available
