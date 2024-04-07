@@ -6,7 +6,7 @@ This new version is all about modernizing the project (for modern tooling and a 
 - New Modern Alpine Theme (inspired by Ag-Grid) that can be customized via SASS and/or CSS variables (Classic Theme is also still available)
 - Replaced (removed) all images with a small subset of SVGs that can also be colorized via pure CSS (see [SlickGrid Icons](http://6pac.github.io/SlickGrid/examples/example-icons.html))
 
-With this latest version release, we can now say that our journey into modernizing the project is, for the most part, completed (it started with v3 by removing jQueryUI, followed by jQuery removal in v4 and today we modernize the project in v5. Finally all of that being said, we do not expect any major (aka breaking) changes & versions for the foreseeable future... we're pretty much done!!! 
+With this latest version release, we can now say that our journey into modernizing the project is, for the most part, completed (it started with v3 by removing jQueryUI, followed by jQuery removal in v4 and today we modernize the project in v5). Finally all of that being said, we do not expect any major (aka breaking) changes & versions for the foreseeable future... we're pretty much done!!! 
 
 **See [Migration](#migration) below for instructions or keep reading for more details about this release.**
 
@@ -38,8 +38,8 @@ Here's a quick example of how we can now use TypeScript with SlickGrid (see [Typ
 import { Column, GridOption, SlickDataView, SlickGrid } from 'slickgrid';
 
 let data: any[] = []; // or `data: User[] = [];` with a User interface  then provide it as a Generic to SlickGrid (see below)
-let columns: Column[] = [{ id: 'firstName', name: 'First Name', field: 'firstName' }, /* ... */ ];
-let options: GridOption = { enableCellNavigation: true, /* ... */ };
+let columns: Column[] = [{ id: 'firstName', name: 'First Name', field: 'firstName' }, ...]; // or `Column<User>[]` if you want add column type
+let options: GridOption = { enableCellNavigation: true, ... };
 
 let grid = new SlickGrid('#myGrid', data, columns, options);
 // let grid = new SlickGrid<User>('#myGrid', data, columns, options); // or with a User provided to SlickGrid as Generic type
@@ -50,15 +50,15 @@ let dataView = new SlickDataView({ inlineFilter: true });
 ```
 
 #### Styling
-We have a new optional Alpine Theme which is now used by most examples (not all of them), if you wanted to compare both the classic (previous theme) and the new Alpine Theme, you could just go to this new [ESM Example](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html) and toggle the 2 themes by using associated Theme buttons.
+We have a new optional Alpine Theme which is now used by most examples (not all of them), if you wanted to compare both the classic (previous theme) and the new Alpine Theme, you could just go to the new [ESM Example](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html) and toggle the 2 themes by using associated Theme buttons.
 
 ### Contributions
-We welcome any new contributions, for example it shouldn't be too hard to add a dark Alpine theme and a contribution would be more than welcome. Please do remember that it is an Open Source project and most of this work is achieved in our spare time (for free) and so we welcome any contributions but please be respectful.
+We welcome any new contributions, for example it shouldn't be too hard to add a dark Alpine theme and a contribution would be more than welcome. Please do remember that this is an Open Source project and most of this work is achieved in our spare time (for free) and so we welcome any contributions but please be respectful.
 
 ## Migration
 
 #### Deprecated code
-Please note that to align all Menu plugins, we decided to rename all Menu plugins item array list as `commandItems`, changes are preferred that is even if the previous names are still working, they will only be removed in a future major version (if it ever happen), for now though we will show a console warning to the user. The changes are focused on just 2 plugins which are the following:
+Please note that to align all Menu plugins, we decided to rename all menu item array lists as `commandItems`, these changes are preferred but the old names will still work for the moment, they will only be removed in a future major version (if it ever happen). For the moment, we will show console warnings to the user when using deprecated names. The changes are focused on just these 2 plugins:
 - Header Menu
   - renamed `items` to `commandItems`
 - Grid Menu
@@ -67,9 +67,9 @@ Please note that to align all Menu plugins, we decided to rename all Menu plugin
 
 
 #### Deprecated code & removed
-DataView `setAggregators` and `groupBy` methods were mark as deprecated many years ago and removed in this release. They were replaced by `setGrouping`, so just make sure that you use the newer `setGrouping` method if you haven't already. 
+DataView `setAggregators` and `groupBy` methods were marked as deprecated many years ago and so we removed them in this release. They were replaced by `setGrouping`, so just make sure that you use the newer `setGrouping` method if you haven't already. 
 
-We also no longer need any of the `firebugx` code, and that was removed, because all browsers now have much improved developer tools.
+We also no longer need any of the `firebugx` code, and they were all removed (that is because all browsers now have much improved developer tools).
 
 #### All images were replaced by SVGs
 All images (`.gif`, `.png`, ...) were deleted and replaced by a small subset of SVGs icons in pure CSS (icons are prefixed with `sgi` keyword for "Slick Grid Icons") which can also be colorized via CSS (see [SlickGrid Icons](http://6pac.github.io/SlickGrid/examples/example-icons.html) page). 
@@ -88,7 +88,7 @@ const draggableGrouping = new Slick.DraggableGrouping({
 ```
 
 #### Draggable Grouping
-Since we migrated to TypeScript Classes and no longer use any global `var`, it caused a scope issue when using the `DraggableGrouping` plugin, so you will need to add a `.bind(...)` on the plugin instance to point it to the correct scope.
+Since we migrated to TypeScript Classes and no longer use any global `var`, however please that note that this caused a scoping issue when using the `DraggableGrouping` plugin, so you will need to add a `.bind(...)` on the plugin instance to point it to the correct scope.
 ```diff
 const draggableGrouping = new Slick.DraggableGrouping();
 const gridOptions = {
@@ -103,7 +103,7 @@ const gridOptions = {
 #### Standalone scripts (`iife`)
 For users who still want to use standalone `<script>`, the migration is quite simple and you will simply have to update your script locations and that's about it. Using standalone scripts will keep providing users with independent scripts the same as before (`slick.grid.js`, `plugins/slick.headermenu.js`, ...) but from a different location [`dist/browser/...`](https://github.com/6pac/SlickGrid/tree/master/dist/browser)
 
-> **Note** it is very **important** that `slick.core.js` is imported **first** because that is the script that creates the `Slick` namespace. The order might have not been important in the past, but it is today to support all 3 build types.
+> **Note** it is very **important** that `slick.core.js` is imported **first** because that is the script that creates the `Slick` namespace. The order might not have been important in the past, but it is today in order to support all 3 build types.
 
 ```diff
 - <script src="slickgrid/slick.core.js"></script>
@@ -113,10 +113,10 @@ For users who still want to use standalone `<script>`, the migration is quite si
 ```
 or from a CDN like [JsDelivr](https://www.jsdelivr.com/package/npm/slickgrid)
 ```ts
-<link href="https://cdn.jsdelivr.net/npm/slickgrid@5.7.0/dist/styles/css/slick-alpine-theme.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/slickgrid@5.9.0/dist/styles/css/slick-alpine-theme.min.css" rel="stylesheet">
 
-<script src="https://cdn.jsdelivr.net/npm/slickgrid@5.7.0/dist/browser/slick.core.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/slickgrid@5.7.0/dist/browser/slick.grid.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/slickgrid@5.9.0/dist/browser/slick.core.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/slickgrid@5.9.0/dist/browser/slick.grid.min.js"></script>
 ```
 
 #### ES6 / ESM (`cjs`, `esm`)
@@ -124,7 +124,7 @@ By using [esbuild](https://esbuild.github.io/) we can provide multiple new targe
 
 > **Note** all core files and plugins are exported with the `Slick` prefix (e.g. `SlickGrid`, `SlickDataView`, `SlickColumnPicker`, ...) with some exceptions (`Aggregators`, `Editors`, `Formatters` and all enums like `ColAutosizeMode`, `RowSelectionMode`, ...)
 
-For a demo, you can take a look at this [ESM - Example 4](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html) or the new awesome demo for a [Realtime Trading - High Frequency Update](http://6pac.github.io/SlickGrid/examples/example-trading-esm.html)
+For a demo, you can take a look at this [ESM - Example 4](http://6pac.github.io/SlickGrid/examples/example4-model-esm.html) or our new awesome demo of a [Realtime Trading - High Frequency Update](http://6pac.github.io/SlickGrid/examples/example-trading-esm.html) dashboard.
 
 ```diff
 - <script src="slickgrid/slick.core.js"></script>
@@ -166,14 +166,14 @@ For example, the grid border outline requires this container class to exist for 
 - <div id="myGrid" style="width:100%;height:500px;"></div>
 + <div id="myGrid" class="slick-container" style="width:100%;height:500px;"></div>
 ```
-We now also use CSS Flex for some part of the grid, like the column headers that could help in supporting RTL. 
+We now also use CSS flexbox for some part of the grid, like the column headers and that could help in supporting RTL. 
 
 ##### CSS / SASS variables
-With the new Alpine Theme, we went all in and we also provide both CSS and SASS variables for easy customization, both of them can be found under the `dist/css` or `dist/sass` folders. For example if you want to use SASS, you can import it. 
+With the new Alpine Theme, we went all in and we also provide both CSS and SASS variables for easy customization, both of them can be found under the `dist/styles/css` or `dist/styles/sass` folders. For example if you want to use SASS, you can simply import it. 
 
-See available [SASS variables](https://github.com/6pac/SlickGrid/blob/master/src/styles/_variables.scss), also the CSS variable are named with the same name except that you would replace the `$` prefix with `--` (i.e.: for SASS `$alpine-font-size` and for CSS `--alpine-font-size`)
+See available [SASS variables](https://github.com/6pac/SlickGrid/blob/master/src/styles/_variables.scss), also note that the CSS variables are named with the same name except that you simply need to replace the `$` prefix with `--` prefix (e.g.: for SASS `$alpine-font-size` and for CSS `--alpine-font-size`)
 
-> **Note** we use CSS Variable as the first choice with SASS variable as a [fallback](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties#custom_property_fallback_values), this mean that if the user is defining both a CSS & SASS variables using the same name, then the CSS variable will win because the SASS is a fallback, however if only a SASS variable is defined then the SASS variable will be used.
+> **Note** since CSS Variables offers a fallback when first option is not found, we can use that to our advantage to offer CSS variables as the first choice and SASS variables as a [fallback](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties#custom_property_fallback_values). This mean that if the user is defining both a CSS & SASS variable using the same name, then the CSS variable will win because the SASS is a fallback, however if only a SASS variable is defined then the SASS variable will be used.
 
 ###### with CSS (located under [`dist/styles/css`](https://github.com/6pac/SlickGrid/tree/master/dist/styles/css))
 ```css
@@ -213,7 +213,7 @@ Below is a list of other ports which extends from this SlickGrid fork and could 
 Since we now use TypeScript, we can now provide extra features for free, we now have Types (interfaces, enums, types, ...), Generics and it's also extendable as shown below.
 
 ##### SlickGrid & SlickDataView Generics
-We added optional TS Generics to provide item data context interface on the SlickGrid and/or SlickDataView so that you can call any methods from them and automatically get the associated item interface type for them.
+We added optional TS Generics to provide the item data context interface on the SlickGrid and/or SlickDataView so that you can call any methods from them and automatically get the associated item interface type for them.
 ```ts
 import { SlickGrid, SlickDataView } from 'slickgrid';
 
@@ -261,9 +261,9 @@ dv.onDestroy.subscribe(() => console.log('DataView was destroyed'));
 ```
 
 ### Final Note
-That's it, enjoy the lib and feel free to contribute to the project. If you encounter any problems, create a new issue or a Discussion. Please remember to keep Questions for [Stack Overflow](https://stackoverflow.com/search?q=slickgrid), cheers ⭐🍺🚀 
+That's it, enjoy the lib and feel free to contribute to the project. If you encounter any problems, create a new issue or a [Discussion](https://github.com/6pac/SlickGrid/discussions). Please remember to keep Questions on [Stack Overflow](https://stackoverflow.com/search?q=slickgrid), cheers ⭐🍺🚀 
 
 ## Quick Survey ✨
-We made a quick little poll for fun, it would be nice to hear from you, thanks for taking the time to participate 
+We made a quick little poll for fun, it would be nice to hear from you, thanks for taking the time to participate and tell us what you like. Cheers
 
 [What do you think was the most exciting change(s) for you?](https://github.com/6pac/SlickGrid/discussions/853)
