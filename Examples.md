@@ -76,7 +76,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Auto scroll when dragging](http://6pac.github.io/SlickGrid/examples/example-auto-scroll-when-dragging.html)
 * [Grid with Hidden Columns](https://6pac.github.io/SlickGrid/examples/example-column-hidden.html)
 * [Frozen Grid with Hidden Columns](https://6pac.github.io/SlickGrid/examples/example-frozen-columns-and-column-group-hidden-col.html)
-* [CSP Header (Content Security Policy](https://6pac.github.io/SlickGrid/examples/example-csp-header.html)
+* [CSP Header (Content Security Policy](https://6pac.github.io/SlickGrid/examples/example-csp-header.html))
 * [Custom Formatter using native HTML](https://6pac.github.io/SlickGrid/examples/example4-model-html-formatters.html)
 
 ## Bootstrap, Dynamic Grids and Third Party component editors
