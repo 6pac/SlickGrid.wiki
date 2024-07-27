@@ -8,6 +8,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Interactive grouping and aggregates](http://6pac.github.io/SlickGrid/examples/example-grouping-esm.html)
 * [Realtime Trading - High Frequency Update](http://6pac.github.io/SlickGrid/examples/example-trading-esm.html) (**must see demo**)
 * [Web Component with custom PubSub Service](http://6pac.github.io/SlickGrid/examples/example-web-component-pubsub-esm.html)
+* [Infinite Scroll with DataView](http://6pac.github.io/SlickGrid/examples/example-infinite-scroll-esm.html)
 
 ## Basic Use
 
