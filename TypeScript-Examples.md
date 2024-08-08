@@ -30,7 +30,9 @@ let grid = new SlickGrid('#myGrid', dataView, columns, options);
 ```
 
 ### Basic Example with data interface
-or even better by providing an interface and add types to your data
+
+You could also make it better by providing data types via TypeScript Generics on the SlickGrid class, so that any SlickGrid/SlickDataView will now be typed when retrieving any data context, i.e. `grid.getDataItem(0)` will be inferred as a `User` type
+
 ```ts
 // example.ts (TypeScript file)
 import { Column, GridOption, SlickDataView, SlickGrid } from 'slickgrid';
@@ -55,18 +57,19 @@ const item = dataView.getItemByIdx(0); // inferred as a User type
 ```
 
 ### Most exports start with the `Slick` prefix with some exceptions
+
 All core, controls and plugins files are exported with the `Slick` prefix (i.e. `SlickGrid`, `SlickDataView`, `SlickColumnPicker`, ...) with some exceptions (`Aggregators`, `Editors`, `Formatters` and all enums like `ColAutosizeMode`, `RowSelectionMode`, ...)
 
 For example 
 
 ```ts
 import {
-  // all grouped stuff are without `Slick` prefix
+  // all Grouping stuffs are without the `Slick` prefix
   Aggregators,
   Editors,
   Formatters,
 
-  // all enums and types are also without `Slick` prefix
+  // all enums/types are also without the `Slick` prefix
   ColAutosizeMode, 
   RowSelectionMode,
   Utils,
@@ -82,10 +85,13 @@ import {
 ```
 
 ### TypeScript Extendable
-Since we now use TypeScript, we can now provide extra features for free, we now have Types (interfaces, enums, types, ...), Generics and it's also extendable as shown below.
+
+Since we now use TypeScript, we can also get extra features for free, because we now have Types (interfaces, enums, types, ...), Generics and it's even easily extendable as shown below.
 
 ##### SlickGrid & SlickDataView Generics
-We added optional TS Generics to provide item data context interface on the SlickGrid and/or SlickDataView so that you can call any methods from them and automatically get the associated item interface type for them.
+
+We added optional TS Generics to provide item data context interface on the `SlickGrid` and/or `SlickDataView` so that you can call any methods from them and automatically get the associated item interface types for them.
+
 ```ts
 import { SlickGrid, SlickDataView } from 'slickgrid';
 
@@ -107,7 +113,8 @@ const item = dataView.getItemByIdx(0); // item will be User TS type
 The SlickGrid class actually has 3 **optional** Generics, but you will rarely use the last 2. The 1st Generic is the item type (as shown above), the 2nd is if you want to extend the `Column` interface and finally the 3rd and last Generic is if you want to extend the `GridOption` interface (these extra Generics were mainly added for Slickgrid-Universal since that library also has extra Column & GridOption properties)
 
 ##### Class `extends`
-Since we opted to use `protected` (instead of `private`) across all our TypeScript code, it makes it easy to `extends` any of these TS classes whenever you wish to customize or add extra methods on any of the SlickGrid classes (not just core files but also Controls and Plugins as well).
+
+Since we opted to use `protected` (instead of `private`) across all our TypeScript code, it makes it easy to `extends` any of these TS classes whenever you wish to customize or add extra methods on any of the `SlickGrid` classes (not just core files but also Controls and Plugins as well).
 
 ```ts
 // for example let's extend Slick DataView
