@@ -1,7 +1,18 @@
 ### Basic Example
 Below is a very basic example when using TypeScript
 
-> **Note** make sure that your import is `from 'slickgrid';` and not `from 'slickgrid/*';` which can cause problems
+##### 1. Let's first create a div element that will hold our grid
+For the grid to work, it has to have a defined `height` OR you could also use the `autoHeight` grid option
+
+> **note:** be aware that the `autoHeight` disables the Virtual Scroll which can be a problem with large dataset, you typically want to use this option with small dataset only
+
+```html
+ <div id="myGrid" class="slick-container alpine-theme" style="width:100%; height:500px;"></div>
+```
+
+##### 2. Second, let's create and initialize the grid
+
+Create the grid and reference the div (`#myGrid` in our use case) and again make sure that your grid has a defined height (by either a `height` on your div OR use the `autoHeight` grid option)
 
 ```ts
 // example.ts (TypeScript file)
