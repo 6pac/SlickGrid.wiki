@@ -103,12 +103,13 @@ const gridOptions = {
 #### Standalone scripts (`IIFE`)
 For users who still want to use standalone `<script>`, the migration is quite simple and you will simply have to update your script locations and that's about it. Using standalone scripts will keep providing users with independent scripts the same as before (`slick.grid.js`, `plugins/slick.headermenu.js`, ...) but from a different location [`dist/browser/...`](https://github.com/6pac/SlickGrid/tree/master/dist/browser)
 
-> **Note** it is very **important** that `slick.core.js` is imported **first** because that is the script that creates the `Slick` namespace. The order might not have been important in the past, but it is today in order to support all 3 build types.
+> **Note** it is very **important** that `slick.core.js` and `slick.interaction.js` are imported **first** because core is the script that creates the `Slick` namespace and interaction is required by the grid. The order might not have been important in the past, but it is today in order to support all 3 build types.
 
 ```diff
 - <script src="slickgrid/slick.core.js"></script>
 - <script src="slickgrid/slick.grid.js"></script>
 + <script src="slickgrid/dist/browser/slick.core.js"></script>
++ <script src="slickgrid/dist/browser/slick.interactions.js"></script>
 + <script src="slickgrid/dist/browser/slick.grid.js"></script>
 ```
 or from a CDN like [JsDelivr](https://www.jsdelivr.com/package/npm/slickgrid)
@@ -116,6 +117,7 @@ or from a CDN like [JsDelivr](https://www.jsdelivr.com/package/npm/slickgrid)
 <link href="https://cdn.jsdelivr.net/npm/slickgrid@5.9.0/dist/styles/css/slick-alpine-theme.min.css" rel="stylesheet">
 
 <script src="https://cdn.jsdelivr.net/npm/slickgrid@5.9.0/dist/browser/slick.core.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/slickgrid@5.9.0/dist/browser/slick.interactions.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/slickgrid@5.9.0/dist/browser/slick.grid.min.js"></script>
 ```
 
