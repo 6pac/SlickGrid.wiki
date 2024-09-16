@@ -104,7 +104,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Plugin: Row Detail Panel](http://6pac.github.io/SlickGrid/examples/example16-row-detail.html)
 * [Plugin: Context Menu & Cell Menu](http://6pac.github.io/SlickGrid/examples/example-plugin-contextmenu.html)
 * [Plugin: Grid State](https://6pac.github.io/SlickGrid/examples/example-0070-plugin-state.html)
-* [3 Plugins combo: RowDetail / RowMoveManager / RowMove](https://6pac.github.io/SlickGrid/examples/example-row-detail-selection-and-move.html)
+* [3 Plugins combo: RowDetail / RowMoveManager / RowSelection](https://6pac.github.io/SlickGrid/examples/example-row-detail-selection-and-move.html)
 * [Move Rows between 2 grids](https://6pac.github.io/SlickGrid/examples/example-drag-row-between-grids.html)
 * [Initialising header column sorting using an external function](http://6pac.github.io/SlickGrid/examples/example-external-headersort.html)
 * [Plugin: Custom Tooltip](http://6pac.github.io/SlickGrid/examples/example-plugin-custom-tooltip.html)
