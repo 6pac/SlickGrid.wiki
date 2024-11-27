@@ -18,6 +18,7 @@ As included in the examples or described in stable releases:
 | editorLock | Slick.GlobalEditorLock | A Slick.EditorLock instance to use for controlling concurrent data edits. |
 | enableAddRow | false | If true, a blank row will be displayed at the bottom - typing values in that row will add a new one. Must subscribe to onAddNewRow to save values. |
 | enableAsyncPostRender | false | If true, async post rendering will occur and asyncPostRender delegates on columns will be called. |
+| enableAutoSizeColumns | false | Automatically resize the column headers whenever the grid size changes. |
 | enableCellRangeSelection | null| **WARNING**: Not contained in SlickGrid 2.1, may be deprecated |
 | enableCellNavigation | true | Appears to enable cell virtualization for optimized speed with large datasets |
 | enableColumnReorder | true||
