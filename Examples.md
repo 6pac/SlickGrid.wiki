@@ -37,7 +37,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [No vertical scrolling (autoHeight)](http://6pac.github.io/SlickGrid/examples/example11-autoheight.html)
 * [Filling the whole window](http://6pac.github.io/SlickGrid/examples/example12-fillbrowser.html)
 * [Colspan](http://6pac.github.io/SlickGrid/examples/example-colspan.html)
-* [Rowspan - Employees Timesheets](http://6pac.github.io/SlickGrid/examples/example-0031-row-span.html)
+* [Rowspan - Employees Timesheets](http://6pac.github.io/SlickGrid/examples/example-0031-row-span-employees.html)
 * [Rowspan - large dataset](http://6pac.github.io/SlickGrid/examples/example-0032-row-span-many-columns.html)
 * [Column grouping](http://6pac.github.io/SlickGrid/examples/example-column-group.html)
 * [Grid auto-resize on browser resize](http://6pac.github.io/SlickGrid/examples/example15-auto-resize.html)
