@@ -29,6 +29,17 @@ let dataView = new SlickDataView({ inlineFilter: true });
 let grid = new SlickGrid('#myGrid', dataView, columns, options);
 ```
 
+> **Note** since SortableJS is a hard dependency, you will also need to make sure that you import it and you assign it to the global `window` object (unless you load it through `<script>`, if so then there's nothing to do). Another way would to be to configure it in your WebPack or Vite config to make it available globally. 
+
+```sh
+npm install sortablejs @types/sortablejs
+```
+
+```ts
+import Sortable from 'sortablejs';
+(window as any).Sortable = Sortable;
+```
+
 ### Basic Example with data interface
 
 You could also make it better by providing data types via TypeScript Generics on the SlickGrid class, so that any SlickGrid/SlickDataView will now be typed when retrieving any data context, i.e. `grid.getDataItem(0)` will be inferred as a `User` type
