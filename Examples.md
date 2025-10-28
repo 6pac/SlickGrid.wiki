@@ -24,6 +24,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Making it editable](http://6pac.github.io/SlickGrid/examples/example3-editing.html)
 * [Writing compound editors](http://6pac.github.io/SlickGrid/examples/example3a-compound-editors.html)
 * [Implementing undo](http://6pac.github.io/SlickGrid/examples/example3b-editing-with-undo.html)
+* [Using click-edit ('pre-click') mode to update checkboxes](http://6pac.github.io/SlickGrid/examples/example3c-editing-with-pre-click.html)
 * [Using a CompositeEditor to implement detached item edit form](http://6pac.github.io/SlickGrid/examples/example-composite-editor-item-details.html)
 * [CompositeEditor (enhanced) implements detached modal to: Create / Edit / Mass-Update / Mass-Selection](https://6pac.github.io/SlickGrid/examples/example-composite-editor-modal-dialog.html)
 
