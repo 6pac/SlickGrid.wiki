@@ -32,7 +32,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 
 * [Using pre-compiled micro-templates to render cells](http://6pac.github.io/SlickGrid/examples/example8-alternative-display.html)
 * [Spreadsheet: cell range selection, copy'n'paste and Excel-style formula editor](http://6pac.github.io/SlickGrid/examples/example-spreadsheet.html)
-* [Spreadsheet with drag-fill, hybrid selection model and context menu](http://6pac.github.io/SlickGrid/examples/example-spreadsheet-dragfill.html) - new 🚀
+* [Spreadsheet with drag-fill, hybrid selection model and context menu](http://6pac.github.io/SlickGrid/examples/example-spreadsheet-dragfill.html) → new 🚀
 * [Spreadsheet using a DataView: cell range selection](http://6pac.github.io/SlickGrid/examples/example-spreadsheet-dataview.html)
 * [Spreadsheet: features of the previous example plus Excel compatible copy and paste](http://6pac.github.io/SlickGrid/examples/example-excel-compatible-spreadsheet.html)
 * [Spreadsheet: features of the previous example but using a DataView](http://6pac.github.io/SlickGrid/examples/example-excel-compatible-spreadsheet-dataview.html)
@@ -75,7 +75,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 
 * [Explicit initialization](http://6pac.github.io/SlickGrid/examples/example-explicit-initialization.html)
 * [Row selection & reordering](http://6pac.github.io/SlickGrid/examples/example9-row-reordering.html)
-* [Hybrid (row or column) SelectionModel](http://6pac.github.io/SlickGrid/examples/example-plugin-hybridselectionmodel.html) - new 🚀
+* [Hybrid (row or column) SelectionModel](http://6pac.github.io/SlickGrid/examples/example-plugin-hybridselectionmodel.html) → new 🚀
 * [Row reordering (simple example without delete)](http://6pac.github.io/SlickGrid/examples/example9-row-reordering-simple.html)
 * [Using background post-rendering to add graphs](http://6pac.github.io/SlickGrid/examples/example10-async-post-render.html)
 * [Background post-rendering with async cleanup](http://6pac.github.io/SlickGrid/examples/example10a-async-post-render-cleanup.html)
