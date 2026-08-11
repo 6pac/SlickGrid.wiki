@@ -20,6 +20,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Handling events and context menu](http://6pac.github.io/SlickGrid/examples/example7-events.html)
 * [Highlighting and flashing cells](http://6pac.github.io/SlickGrid/examples/example14-highlighting.html)
 * [Adding some formatting](http://6pac.github.io/SlickGrid/examples/example2-formatters-event.html)
+* [Basic use with RTL support](http://6pac.github.io/SlickGrid/examples/example1-simple-rtl.html)
 
 ## Editing
 
@@ -47,6 +48,9 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Grid auto-resize on browser resize](http://6pac.github.io/SlickGrid/examples/example15-auto-resize.html)
 * [Grid column size to content](http://6pac.github.io/SlickGrid/examples/example-size-to-content.html)
 * [Pivoting (read only)](http://6pac.github.io/SlickGrid/examples/example-pivot.html)
+* [Variable row height (rowHeightProvider)](http://6pac.github.io/SlickGrid/examples/example-variable-row-height.html)
+* [Variable row height with cell spans (rowHeightProvider + enableCellRowSpan)](http://6pac.github.io/SlickGrid/examples/example-variable-row-height-spans.html)
+* [Variable row height with frozen columns/rows (rowHeightProvider + frozenColumn/frozenRow)](http://6pac.github.io/SlickGrid/examples/example-variable-row-height-frozen.html">
 
 ## Data-Centric
 
