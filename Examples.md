@@ -50,7 +50,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Pivoting (read only)](http://6pac.github.io/SlickGrid/examples/example-pivot.html)
 * [Variable row height (rowHeightProvider)](http://6pac.github.io/SlickGrid/examples/example-variable-row-height.html)
 * [Variable row height with cell spans (rowHeightProvider + enableCellRowSpan)](http://6pac.github.io/SlickGrid/examples/example-variable-row-height-spans.html)
-* [Variable row height with frozen columns/rows (rowHeightProvider + frozenColumn/frozenRow)](http://6pac.github.io/SlickGrid/examples/example-variable-row-height-frozen.html">
+* [Variable row height with frozen columns/rows (rowHeightProvider + frozenColumn/frozenRow)](http://6pac.github.io/SlickGrid/examples/example-variable-row-height-frozen.html)
 
 ## Data-Centric
 
