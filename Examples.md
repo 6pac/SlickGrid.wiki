@@ -51,8 +51,8 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Variable row height (rowHeightProvider)](http://6pac.github.io/SlickGrid/examples/example-variable-row-height.html) (new ✨)
 * [Variable row height with cell spans (rowHeightProvider + enableCellRowSpan)](http://6pac.github.io/SlickGrid/examples/example-variable-row-height-spans.html) (new ✨)
 * [Variable row height with frozen columns/rows (rowHeightProvider + frozenColumn/frozenRow)](http://6pac.github.io/SlickGrid/examples/example-variable-row-height-frozen.html) (new ✨)
-* [Auto header height - Layout](http://6pac.github.io/SlickGrid/example-auto-header-height.html) (new ✨)
-* [Auto header height - Autosize](http://6pac.github.io/SlickGrid/example-auto-header-height-autosize.html) (new ✨)
+* [Auto header height - Layout](http://6pac.github.io/SlickGrid/examples/example-auto-header-height.html) (new ✨)
+* [Auto header height - Autosize](http://6pac.github.io/SlickGrid/examples/example-auto-header-height-autosize.html) (new ✨)
 
 ## Data-Centric
 
