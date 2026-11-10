@@ -122,13 +122,15 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Initialising header column sorting using an external function](http://6pac.github.io/SlickGrid/examples/example-external-headersort.html)
 * [Plugin: Custom Tooltip](http://6pac.github.io/SlickGrid/examples/example-plugin-custom-tooltip.html)
 
-## Frozen Columns and Rows
-* [Frozen Columns (based on example4-model)](http://6pac.github.io/SlickGrid/examples/example-frozen-columns.html)
-* [Frozen Columns and Rows](http://6pac.github.io/SlickGrid/examples/example-frozen-columns-and-rows.html)
-* [Frozen Columns and Rows on spreadsheet](http://6pac.github.io/SlickGrid/examples/example-frozen-columns-and-rows-spreadsheet.html)
-* [Frozen Columns with auto height](http://6pac.github.io/SlickGrid/examples/example-frozen-columns-autoheight.html)
-* [Frozen Columns with tabs](http://6pac.github.io/SlickGrid/examples/example-frozen-columns-tabs.html)
-* [Frozen Columns with Reordering](http://6pac.github.io/SlickGrid/examples/example-frozen-row-reordering.html)
-* [Frozen Rows (based on example4-model)](http://6pac.github.io/SlickGrid/examples/example-frozen-rows.html)
-* [Frozen Columns and Header Row Grouping Columns](http://6pac.github.io/SlickGrid/examples/example-frozen-columns-and-column-group.html)
+## Pinning and Sticky Columns and Rows
+- [Pinned Columns (based on example4-model)](http://6pac.github.io/SlickGrid/examples/example-pinning-columns.html)
+- [Pinned Columns and Rows](http://6pac.github.io/SlickGrid/examples/example-pinning-columns-and-rows.html)
+- [Pinned Columns and Rows on spreadsheet](http://6pac.github.io/SlickGrid/examples/example-pinning-columns-and-rows-spreadsheet.html)
+- [Pinned Columns with auto height](http://6pac.github.io/SlickGrid/examples/example-pinning-columns-autoheight.html)
+- [Pinned Columns with tabs](http://6pac.github.io/SlickGrid/examples/example-pinning-columns-tabs.html)
+- [Pinned Columns with Reordering](http://6pac.github.io/SlickGrid/examples/example-pinning-row-reordering.html)
+- [Pinned Rows (based on example4-model)](http://6pac.github.io/SlickGrid/examples/example-pinning-rows.html)
+- [Pinned Columns and Header Row Grouping Columns](http://6pac.github.io/SlickGrid/examples/example-pinning-columns-and-column-group.html)
+- [Sticky Financial Report](http://6pac.github.io/SlickGrid/examples/example-sticky-financial-report.html)
+- [Pinned &amp; Sticky Columns (RTL)](http://6pac.github.io/SlickGrid/examples/example-pinning-rtl.html)
 
