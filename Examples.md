@@ -50,7 +50,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Pivoting (read only)](http://6pac.github.io/SlickGrid/examples/example-pivot.html)
 * [Variable row height (rowHeightProvider)](http://6pac.github.io/SlickGrid/examples/example-variable-row-height.html) (new ✨)
 * [Variable row height with cell spans (rowHeightProvider + enableCellRowSpan)](http://6pac.github.io/SlickGrid/examples/example-variable-row-height-spans.html) (new ✨)
-* [Variable row height with frozen columns/rows (rowHeightProvider + frozenColumn/frozenRow)](http://6pac.github.io/SlickGrid/examples/example-variable-row-height-frozen.html) (new ✨)
+* [Variable row height with columns/rows Pinning (rowHeightProvider + Pinning)](http://6pac.github.io/SlickGrid/examples/example-variable-row-height-pinning.html) (new ✨)
 * [Auto header height - Layout](http://6pac.github.io/SlickGrid/examples/example-auto-header-height.html) (new ✨)
 * [Auto header height - Autosize](http://6pac.github.io/SlickGrid/examples/example-auto-header-height-autosize.html) (new ✨)
 
@@ -89,7 +89,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Background post-rendering with async cleanup](http://6pac.github.io/SlickGrid/examples/example10a-async-post-render-cleanup.html)
 * [Auto scroll when dragging](http://6pac.github.io/SlickGrid/examples/example-auto-scroll-when-dragging.html)
 * [Grid with Hidden Columns](https://6pac.github.io/SlickGrid/examples/example-column-hidden.html)
-* [Frozen Grid with Hidden Columns](https://6pac.github.io/SlickGrid/examples/example-frozen-columns-and-column-group-hidden-col.html)
+* [Grid Pinning with Hidden Columns](https://6pac.github.io/SlickGrid/examples/example-pinning-columns-and-column-group-hidden-col.html)
 * [CSP Header (Content Security Policy](https://6pac.github.io/SlickGrid/examples/example-csp-header.html))
 * [Custom Formatter using native HTML](https://6pac.github.io/SlickGrid/examples/example4-model-html-formatters.html)
 
