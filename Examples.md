@@ -122,7 +122,7 @@ This repo has significantly expanded the set of Examples from the mleibman repo
 * [Initialising header column sorting using an external function](http://6pac.github.io/SlickGrid/examples/example-external-headersort.html)
 * [Plugin: Custom Tooltip](http://6pac.github.io/SlickGrid/examples/example-plugin-custom-tooltip.html)
 
-## Pinning and Sticky Columns and Rows
+## Pinning and Sticky Columns and Rows (new ✨)
 - [Pinned Columns (based on example4-model)](http://6pac.github.io/SlickGrid/examples/example-pinning-columns.html)
 - [Pinned Columns and Rows](http://6pac.github.io/SlickGrid/examples/example-pinning-columns-and-rows.html)
 - [Pinned Columns and Rows on spreadsheet](http://6pac.github.io/SlickGrid/examples/example-pinning-columns-and-rows-spreadsheet.html)
